@@ -1,0 +1,344 @@
+{
+ "date": "2026-12-30",
+ "issue": "33476",
+ "energy_count": 2,
+ "items": [
+  {
+   "n": 1,
+   "file": "Resmi_Gazete_20261230-1.htm",
+   "official_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-1.htm",
+   "issuer": "",
+   "title": "",
+   "energy": false,
+   "method": "htm",
+   "chars": 14436,
+   "verification": {
+    "passes": 1,
+    "unconfirmed_numbers": [],
+    "note": "HTML metin — doğrudan okunur"
+   },
+   "decisions": [],
+   "text": "30 Aralık 2026 ÇARŞAMBA \n Resmî Gazete \n Sayı : 33476 \n YÖNETMELİK \n Çevre, Şehircilik ve İklim Değişikliği Bakanlığı\r\n (Tapu ve Kadastro Genel Müdürlüğü)’ ndan : \n TAŞINMAZ\r\n DEĞERLEME RAPORU VERİLERİNİN TAPU VE KADASTRO \n GENEL MÜDÜRLÜĞÜNE ELEKTRONİK ORTAMDA \n GÖNDERİLMESİNE İLİŞKİN YÖNETMELİK \n BİRİNCİ BÖLÜM \n Başlangıç Hükümleri \n Amaç \n MADDE 1- (1) Bu Yönetmeliğin amacı; taşınmaz piyasa\r\n değerlerinin izlenmesi, değer haritalarının üretilerek güncel tutulması ve\r\n Değer Bilgi Merkezinin veri altyapısının oluşturulması amacıyla gayrimenkul\r\n değerleme raporlarında yer alan verilerin Tapu ve Kadastro Genel\r\n Müdürlüğüne elektronik ortamda ve bedelsiz olarak gönderilmesine ilişkin\r\n usul ve esasları belirlemektir. \n Kapsam \n MADDE 2- (1) Bu Yönetmelik; Sermaye Piyasası Kurulu ve/veya\r\n Bankacılık Düzenleme ve Denetleme Kurumu tarafından yetkilendirilen değerleme\r\n kuruluşlarınca; kamu kurum ve kuruluşları, bankalar ile diğer finansal\r\n kuruluşlar adına düzenlenen değerleme raporlarını, sermaye piyasası\r\n mevzuatı uyarınca hazırlanan değerleme raporlarını ve bu raporlara ait\r\n verilerin aktarım süreçlerini kapsar. \n Dayanak \n MADDE 3- (1) Bu Yönetmelik; 22/12/1934 \r\n tarihli ve 2644 sayılı Tapu Kanununun ek 4 üncü maddesine ve 4 sayılı\r\n Bakanlıklara Bağlı, İlgili, İlişkili Kurum ve Kuruluşlar ile Diğer Kurum ve\r\n Kuruluşların Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesinin 484 üncü\r\n maddesinin birinci fıkrasının (e) bendine dayanılarak hazırlanmıştır. \n Tanımlar \n MADDE 4- (1) Bu Yönetmelikte geçen; \n a) Değer Bilgi Merkezi: Genel Müdürlüğün\r\n Gayrimenkul Yönetim Sistemi kapsamında, çeşitli kaynaklardan temin edilen\r\n taşınmaz fiyat, değer ve öznitelik verilerinin tutulduğu, bu veriler\r\n kullanılarak toplu değerleme modellerinin geliştirildiği, uygulandığı ve\r\n değer tespitlerinin yapıldığı, değerleme sonuçlarının raporlandığı ve 2 ve\r\n 3 boyutlu değer haritalarının oluşturularak sunulduğu bilgi sistemini, \n b) Değer haritası: Ülke genelinde\r\n veya belirlenen idari sınır ya da değerleme bölgesi kapsamındaki taşınmazların,\r\n belirli bir değer tarihi itibarıyla toplu değerleme yöntemleri ile\r\n istatistiksel ve ekonometrik modeller\r\n kullanılarak belirlenen piyasa değerlerini veya birim değerlerini, kadastral , idari ve mekânsal sınırlarla\r\n ilişkilendirilmiş biçimde Coğrafi Bilgi Sistemleri ortamında gösteren,\r\n Genel Müdürlük tarafından üretilen, onaylanan ve periyodik olarak güncellenen\r\n tematik ve mekânsal veri katmanını, \n c) Değerleme kuruluşu: 31/8/2019 \r\n tarihli ve 30874 sayılı Resmî Gazete’de yayımlanan Sermaye Piyasasında\r\n Faaliyette Bulunacak Gayrimenkul Değerleme Kuruluşları Hakkında Tebliğ\r\n (III-62.3) uyarınca Sermaye Piyasası Kurulunca veya 12/1/2017 tarihli ve\r\n 29946 sayılı Resmî Gazete’de yayımlanan Bankaların Değerleme Hizmeti Almaları\r\n ve Bankalara Değerleme Hizmeti Verecek Kuruluşların Yetkilendirilmesi ve\r\n Faaliyetleri Hakkında Yönetmelik uyarınca Bankacılık Düzenleme ve Denetleme\r\n Kurumunca yetkilendirilen ve taşınmazların, taşınmaz projelerinin veya\r\n taşınmaza bağlı hak ve faydaların değerlemesi faaliyetinde bulunan anonim\r\n şirketler ile bu düzenlemelerin yerine geçen düzenlemeler kapsamında\r\n yetkilendirilen kuruluşları, \n ç) Değerleme verisi: Değerleme raporunun bütününe\r\n (PDF/fiziki evrak) ihtiyaç duyulmaksızın, taşınmazların piyasa değeri ve\r\n diğer değer bilgilerini, taşınmaz öznitelik bilgilerini, değerleme ve rapor\r\n tarihlerini içeren, Genel Müdürlük tarafından belirlenen standarda uygun ve\r\n veri setinin bileşeni olan veriyi, \n d) GABİM: Merkezi Kayıt Kuruluşu Gayrimenkul Bilgi\r\n Merkezi Anonim Şirketini, \n e) Genel Müdürlük: Tapu ve Kadastro Genel\r\n Müdürlüğünü, \n f) Taşınmaz numarası: Tapu ve Kadastro Bilgi\r\n Sisteminde her bir taşınmaz için oluşturulan benzersiz taşınmaz kimlik\r\n numarasını, \n g) Veri sağlayıcı kurum ve kuruluşlar: Değerleme\r\n raporu düzenlettiren kamu kurum ve kuruluşlarını, gayrimenkul yatırım\r\n ortaklıklarını, gayrimenkul yatırım fonlarının kurucusu olan portföy yönetim şirketlerini, sermaye piyasası\r\n mevzuatına tabi diğer kuruluşları, bankaları ve diğer finansal kuruluşları\r\n ile değerleme kuruluşlarını, \n ğ) Veri seti: Genel Müdürlük tarafından belirlenen\r\n ve Değer Bilgi Merkezine aktarımı zorunlu olan verileri, \n ifade eder. \n İKİNCİ BÖLÜM \n Veri Gönderim\r\n Usul ve Esasları ile Ön Kontrol Süreçleri \n Verilerin\r\n girişi ve gönderim süresi \n MADDE 5- (1) Değerleme raporlarında yer alan veriler; \n a) Bankacılık Düzenleme ve Denetleme Kurumunun\r\n gözetim ve denetimine tabi bankalar ve diğer finansal kuruluşların\r\n talepleri üzerine üretilen değerleme raporlarına ilişkin veriler, bankalar\r\n ve diğer finansal kuruluşlar tarafından, \n b) Gayrimenkul yatırım ortaklıkları, gayrimenkul\r\n yatırım fonları faaliyetleri ile diğer sermaye piyasası mevzuatı kapsamında\r\n hazırlanan değerleme raporlarına ilişkin veriler; gayrimenkul yatırım\r\n ortaklıklarına ilişkin olanlar gayrimenkul yatırım ortaklığı, gayrimenkul\r\n yatırım fonlarına ilişkin olanlar fonun kurucusu olan portföy \r\n yönetim şirketi, diğer sermaye piyasası mevzuatı kapsamında hazırlananlar\r\n ise ilgili kuruluşlar tarafından, \n elektronik ortamda Genel Müdürlüğe gönderilir. \n c) Kamu kurum ve kuruluşları tarafından değerleme\r\n kuruluşlarına düzenlettirilen değerleme raporlarına ilişkin veriler\r\n değerleme kuruluşu tarafından GABİM’e aktarılır.\r\n Bu veriler GABİM tarafından aylık olarak Değer Bilgi Merkezine iletilir. \n ç) Gayrimenkul yatırım ortaklıkları dışındaki halka\r\n açık ortaklıkların önemli nitelikteki işlemleri veya ilişkili taraf\r\n işlemleri kapsamında değerleme kuruluşlarına düzenlettirdiği değerleme raporlarına\r\n ilişkin veriler de (c) bendinde belirtilen usulle iletilir. \n (2) Veri sağlayıcı kurum ve kuruluşlar, kendi\r\n sistemleri üzerinden nihai onayını verdikleri değerleme raporlarına ait\r\n verileri, raporun sistemde onaylandığı an itibarıyla veya en geç yedi gün\r\n içerisinde elektronik ortamda Genel Müdürlüğe iletmekle yükümlüdür.\r\n Gayrimenkul yatırım ortaklıkları bakımından birinci fıkranın (b) bendi\r\n kapsamındaki gönderim yükümlülüğü, paylarının ilk halka arzına ilişkin\r\n olarak Sermaye Piyasası Kurulunca onaylanan izahnamenin \r\n ekinde yer alan değerleme raporlarından itibaren uygulanır; bu raporlar\r\n bakımından süre, izahnamenin onay tarihinden\r\n başlar. \n (3) Değerleme raporlarına ilişkin veri iletimi\r\n yalnızca internet servisleri ve entegrasyon \r\n altyapısı üzerinden gerçekleştirilir. Elektronik posta, fiziksel ortam gibi\r\n alternatif yöntemlerle yapılan gönderimler kabul edilmez. \n (4) Değerleme raporunun doğrudan GABİM tarafından\r\n sunulan merkezi yazılım altyapıları üzerinden hazırlanması ve onaylanması\r\n hâlinde, ilgili veriler ayrıca bir bildirime gerek kalmaksızın sisteme\r\n iletilmiş sayılır. \n (5) Verileri Genel Müdürlüğe gönderilmiş olan\r\n değerleme raporlarının herhangi bir nedenle iptal edilmesi, revize edilmesi\r\n veya yeniden düzenlenmesi hâlinde, güncel veriler raporun onaylandığı an\r\n itibarıyla veya en geç yedi gün içerisinde, rapor numarası, eski raporun\r\n referans numarası, versiyon numarası ve versiyon\r\n tarihi bilgilerini içerecek şekilde aynı usulle gönderilir. \n Veri\r\n standartları ve ön kontrol \n MADDE 6- (1) Veri sağlayıcı kurum ve kuruluşlar, veri\r\n setini Genel Müdürlüğün belirlediği usul ve esaslara uygun ve eksiksiz\r\n olarak Değer Bilgi Merkezine aktarmakla yükümlüdür. \n (2) Veri setinin bu Yönetmeliğin amaç ve kapsamına\r\n uygun olarak belirlenmesi, güncellenmesi ve veri sağlayıcı kurum ve\r\n kuruluşlara bildirilmesi Genel Müdürlük tarafından sağlanır. \n (3) Genel Müdürlük tarafından belirlenen veri\r\n setini içermeyen değerleme raporlarına ilişkin veriler işleme alınmaz ve\r\n iade edilir. \n (4) Veri sağlayıcı kurum ve kuruluşlardan gelen\r\n veriler Genel Müdürlük tarafından belirlenen standartlara göre ön kontrole\r\n tabi tutulabilir. Kontroller, taşınmaz numarası (aktif veya pasif tüm\r\n taşınmazlar için) verileriyle eşleşecek şekilde doğruluk ve tutarlılık\r\n kontrollerini, değerleme raporlarında yer alan verilerin birbiriyle\r\n mantıksal tutarlılık kontrollerini kapsar. Taşınmaz numarası, Genel\r\n Müdürlük verileriyle eşleştirilemeyen ve tutarsız olan veriler Değer Bilgi\r\n Merkezine alınmaz ve iade edilir. Tutarlılık kontrollerine ilişkin usul ve\r\n esaslar Genel Müdürlük tarafından belirlenir. \n (5) Ön kontrol sonucunda, eksik veri barındıran\r\n veya tutarsızlık tespit edilen kayıtlar, “standart dışı/hatalı veri”\r\n koduyla düzeltilmek üzere, veriyi ileten kuruluşa sistem üzerinden anlık\r\n olarak iade edilir. İade edilen veriler, kuruluşa bildirim tarihinden\r\n itibaren yedi gün içinde düzeltilerek yeniden gönderilir. \n ÜÇÜNCÜ BÖLÜM \n Verilerin\r\n Kullanımı, İşlenmesi ve Kişisel Verilerin Korunması \n Değer\r\n bilgi merkezinin işletilmesi \n MADDE 7- (1) Genel Müdürlük, aktarılan verileri toplu\r\n değerleme yöntemlerinde altlık olarak kullanmak, değer haritalarını üretmek\r\n ve güncellemek ile istatistiksel raporlar yayımlamak amacıyla işler. \n Kişisel\r\n verilerin korunması ve veri güvenliği \n MADDE 8- (1) Bu Yönetmelik kapsamında toplanan, işlenen ve\r\n aktarılan verilerde yer alan kişisel veriler, 24/3/2016 \r\n tarihli ve 6698 sayılı Kişisel Verilerin Korunması Kanunu ve ilgili mevzuat\r\n hükümlerine uygun olarak işlenir ve muhafaza edilir. \n (2) Kişisel veriler, kanunla verilen kamusal\r\n görevin ifası kapsamında yalnızca bu Yönetmeliğin amacına uygun olarak,\r\n zorunlu ve ölçülü biçimde işlenir; kanunlarda açıkça öngörülen haller\r\n dışında üçüncü kişi ve kurumlarla paylaşılamaz. Kamu kurum ve\r\n kuruluşlarının bu Yönetmelik kapsamındaki veri talepleri; ancak talep eden\r\n kurumun teşkilat kanunlarında veya özel kanunlarında açıkça\r\n yetkilendirilmiş olması şartıyla yerine getirilir. Bu kapsamdaki bilgi\r\n paylaşımı; 6698 sayılı Kanun kapsamındaki kişisel verileri hiçbir surette\r\n kapsamaz. Kanuni yetkiyi haiz kurumlarla yapılacak paylaşımlar; münhasıran\r\n söz konusu verilerin Genel Müdürlükçe işlenmesi sonucunda elde edilen toplu\r\n değerleme verileri, değer haritaları ve istatistiki \r\n sonuçlar ile sınırlıdır. \n (3) Genel Müdürlük, kişisel verilerin hukuka aykırı\r\n olarak işlenmesini ve bu verilere erişilmesini önlemek ile verilerin\r\n muhafazasını sağlamak amacıyla gerekli her türlü idari ve teknik tedbiri\r\n almakla yükümlüdür. \n (4) Kişisel veri ihlali tespit edilmesi hâlinde\r\n Genel Müdürlük, ihlali 6698 sayılı Kanun ve ilgili ikincil mevzuata uygun\r\n olarak Kişisel Verileri Koruma Kuruluna ve ilgili kişilere bildirir. \n (5) Bu Yönetmelik kapsamında gerçekleştirilen veri\r\n iletimi, doğrulama, iade ve erişim süreçlerine ilişkin sistem işlem\r\n kayıtları, yetkilendirme kayıtları ve sürüm geçmişleri ile 5 inci maddenin\r\n beşinci fıkrası kapsamında Değer Bilgi Merkezinde mevcut bulunan değerleme\r\n raporlarının herhangi bir sebeple iptal edilmesi, revize edilmesi, yeniden\r\n düzenlenmesi nedeniyle eski sürüm haline gelmiş olan raporlarda yer alan\r\n kişisel veri niteliğindeki bilgiler; sonradan yapılabilecek değişikliklerin\r\n denetlenebilmesi ve olası uyuşmazlıklarda ispat yükümlülüğünün yerine\r\n getirilmesi amacıyla, 28/10/2017 tarihli ve 30224\r\n sayılı Resmî Gazete’de yayımlanan Kişisel Verilerin Silinmesi, Yok Edilmesi\r\n veya Anonim Hale Getirilmesi Hakkında Yönetmelik hükümlerine uygun olarak\r\n on yıl süreyle muhafaza edilir ve süresi sonunda imha edilir. Mülkiyet\r\n bilgilerinden arındırılmış öznitelik verileri ve değer bilgileri ile teknik\r\n log ve istatistiki \r\n sistem verileri ise Değer Bilgi Merkezinin faaliyet amaçları ve teknik\r\n altyapısının sürdürülebilmesi amacıyla muhafaza edilmeye devam edilir. \n (6) 10 uncu madde kapsamında teknik altyapısı\r\n kullanılan kuruluşlar, değer verileri üzerinde hiçbir şekilde mülkiyet veya\r\n tasarruf hakkı iddia edemez. Bu verileri bu Yönetmelikte belirtilen aktarım\r\n amacı dışında kullanamaz, işleyemez, üçüncü taraflarla paylaşamaz ve anılan\r\n kuruluşlar verilerin güvenliğinin sağlanmasına yönelik her türlü idari ve\r\n teknik tedbiri almakla yükümlüdür. \n DÖRDÜNCÜ BÖLÜM \n Bildirim Hükümleri \n Aykırılıkların\r\n tespiti ve bildirimi \n MADDE 9- (1) Bu Yönetmelik kapsamındaki verileri süresi\r\n içerisinde göndermeyen, eksik gönderen veya standart dışı veri göndermekte\r\n ısrar eden, veri girişini ve aktarımını kasten veya ihmalle eksik/hatalı\r\n yapan veya iade edilen verileri süresinde düzeltmeyen, entegrasyon \r\n süreçlerini aksatan veya bedelsiz veri paylaşım kuralını ihlal eden veri\r\n sağlayıcı kurum ve kuruluşlar hakkında, ilgili mevzuatı çerçevesinde\r\n gerekli işlemlerin yapılabilmesi amacıyla, kamu kurum ve kuruluşları\r\n bakımından bağlı bulunulan üst makama, diğer kuruluşlar bakımından\r\n düzenleme ve denetleme yetkisi bulunan kuruma Genel Müdürlük tarafından\r\n bildirimde bulunulur. \n BEŞİNCİ BÖLÜM \n Veri Aktarım\r\n Süreçlerinde İş Birliği ve Teknik Altyapı Kullanımı \n İş\r\n birliği ve teknik altyapı \n MADDE 10- (1) Genel\r\n Müdürlük, bu Yönetmelik kapsamındaki değerleme verilerinin bedelsiz olarak\r\n toplanması, asgari standartlara uygunluğunun ön kontrole tabi tutulması ve\r\n Değer Bilgi Merkezine güvenli bir şekilde aktarılması süreçlerinde; kamu\r\n kurum ve kuruluşları ile kamu kurumu niteliğindeki meslek kuruluşlarının\r\n doğrudan veya dolaylı iştirakiyle kurulan ve gayrimenkul verilerine yönelik\r\n merkezi kayıt ve bilgi kuruluşu işlevini yürüten kuruluşların teknik\r\n altyapısını kullanabilir ve bu kuruluşlarla iş birliği yapabilir. \n (2) Bu madde kapsamında yürütülecek iş birliğine,\r\n teknik entegrasyon süreçlerine ve tarafların hak\r\n ve yükümlülüklerine ilişkin usul ve esaslar, Genel Müdürlük ile ilgili\r\n kuruluş arasında akdedilecek protokol ile belirlenir. \n ALTINCI BÖLÜM \n Çeşitli ve Son\r\n Hükümler \n Veri\r\n aktarım standartları \n MADDE 11- (1) Veri standartları, veri doğrulama kuralları,\r\n API entegrasyon yöntemleri ve veri iletim protokolleri\r\n Genel Müdürlük tarafından hazırlanacak talimat ile belirlenir. \n Geçiş\r\n süreci ve entegrasyon \n GEÇİCİ\r\n MADDE 1- (1) Bu Yönetmelik\r\n kapsamında veri gönderim yükümlülüğü bulunan veri sağlayıcı kurum ve\r\n kuruluşlar, bu Yönetmeliğin yayımı tarihinden itibaren altı ay içerisinde\r\n teknik altyapılarını ve entegrasyonlarını \r\n tamamlamak zorundadır. \n (2) Genel Müdürlük, bu süreyi bir defaya mahsus\r\n olmak üzere en fazla altı ay uzatmaya yetkilidir. \n Yürürlük \n MADDE 12- (1) Bu Yönetmelik yayımı tarihinde yürürlüğe\r\n girer. \n Yürütme \n MADDE 13- (1) Bu Yönetmelik hükümlerini Çevre, Şehircilik ve\r\n İklim Değişikliği Bakanı yürütür."
+  },
+  {
+   "n": 2,
+   "file": "Resmi_Gazete_20261230-2.htm",
+   "official_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-2.htm",
+   "issuer": "Sağlık Bakanlığından",
+   "title": "HASTA HAKLARI YÖNETMELİĞİNDE DEĞİŞİKLİK YAPILMASINA DAİR YÖNETMELİK",
+   "energy": false,
+   "method": "htm",
+   "chars": 16758,
+   "verification": {
+    "passes": 1,
+    "unconfirmed_numbers": [],
+    "note": "HTML metin — doğrudan okunur"
+   },
+   "decisions": [],
+   "text": "30 Aralık 2026 ÇARŞAMBA \n Resmî Gazete \n Sayı : 33476 \n YÖNETMELİK \n Sağlık Bakanlığından: \n HASTA HAKLARI\r\n YÖNETMELİĞİNDE DEĞİŞİKLİK \n YAPILMASINA\r\n DAİR YÖNETMELİK \n MADDE 1- 1/8/1998 tarihli ve 23420 sayılı Resmî Gazete’de yayımlanan\r\n Hasta Hakları Yönetmeliğinin 42/A maddesinin birinci fıkrasının (f)\r\n bendinde yer alan “hasta hakları birimine” ibaresi “hasta ve çalışan\r\n hakları iletişim birimine” şeklinde değiştirilmiştir. \n MADDE 2- Aynı Yönetmeliğin 42/B ve 42/C maddeleri\r\n yürürlükten kaldırılmıştır. \n MADDE 3- Aynı Yönetmeliğe 42/C maddesinden sonra gelmek\r\n üzere aşağıdaki maddeler eklenmiştir. \n “Hasta ve çalışan haklarının korunmasına ilişkin\r\n başvuru esasları \n Madde 42/Ç- Hasta ve çalışanların\r\n talep, şikâyet, teşekkür, görüş ve öneri niteliğindeki başvuruları; Hasta\r\n ve Çalışan Hakları Başvuru Sisteminin internet adresi veya Bakanlıkça\r\n oluşturulan mobil uygulaması üzerinden ya da doğrudan ilgili sağlık kurum\r\n ve kuruluşunun hasta ve çalışan hakları iletişim birimine veya hasta ve\r\n çalışan hakları il koordinatörlüğüne yapılabilir. Birime ve koordinatörlüğe doğrudan yapılan\r\n başvurular, hastanın vekili veya kanuni temsilcisi ile çalışanın vekili,\r\n sendika temsilcisi veya üyesi olduğu kamu kurumu niteliğindeki meslek\r\n kuruluşu tarafından da yapılabilir. \n Adli soruşturma ve kovuşturmalar ile idari soruşturmaya\r\n konu olan başvurular, incelenmez. \n Tıbbi hata iddialarına ilişkin başvurular,\r\n çalışanın özlük ve sendikal haklarına yönelik başvurular ile iş sağlığı ve\r\n güvenliğine yönelik başvurular, ön değerlendirme yapılarak ilgili birime\r\n gönderilir. \n Hasta ve çalışanların başvuruları gizlidir.\r\n Başvuruyu yönlendiren görevliler ile inceleyen üyeler de bu gizliliğe\r\n riayet etmekle yükümlüdür. Başvuru kapsamındaki bilgi ve belgeler, resmî\r\n olarak talep edilmesi ve gizliliğe riayet edilmesi kaydıyla yalnızca idari\r\n soruşturma yapan incelemeciye ya da adli mercilere verilir. \n Hasta hakkında beyaz kod başvurusunda bulunulmuş\r\n olması, hastanın başvuru hakkını engellemez. \n Hasta ve çalışan hakları iletişim birimi \n Madde 42/D- Kurumsal iletişimin\r\n etkin şekilde sürdürülmesine yönelik faaliyetlerin yürütülmesi ile hasta ve\r\n çalışan haklarına ilişkin başvuru, şikâyet ve çözüm süreçlerinin\r\n yönetiminin sağlanması amacıyla hastaneler, sağlık uygulama ve araştırma\r\n merkezleri, ağız ve diş sağlığı tesisleri, tıp merkezleri, poliklinikler, il\r\n ambulans servisi başhekimliği, ilçe sağlık müdürlüğü ve toplum sağlığı\r\n merkezleri bünyesinde hasta ve çalışan hakları iletişim birimleri\r\n oluşturulur. \n Birinci fıkrada sayılanlar dışındaki sağlık kurum\r\n ve kuruluşları için ilçe sağlık müdürlüğü ve toplum sağlığı merkezlerine\r\n başvuru yapılır. \n Hasta ve çalışan hakları iletişim biriminin\r\n görevleri şunlardır: \n a) Hasta ve çalışan hakları\r\n kapsamında Cumhurbaşkanlığı İletişim Merkezi, Sağlık Bakanlığı İletişim\r\n Merkezi ve Hasta ve Çalışan Hakları Başvuru Sistemi üzerinden ya da\r\n doğrudan hasta ve çalışan hakları iletişim birimine yapılan başvurular ile\r\n hasta ve çalışan hakları il koordinatörlüğü tarafından gönderilen\r\n başvuruları inceleyerek yerinde çözmek ve gerektiğinde taraflarla görüşerek\r\n uzlaşı yoluna gidilmesini sağlamak. Yerinde çözülemeyen başvuruları hasta\r\n ve çalışan hakları komisyonuna, komisyon bulunmayan hallerde hasta ve\r\n çalışan hakları kuruluna göndermek. \n b) Çalışanların psikososyal \r\n risk faktörlerinden korunması amacıyla çalışan geri bildirimleri ve kurumsal\r\n verileri değerlendirerek psikososyal risklerin\r\n azaltılmasına yönelik öneriler geliştirmek ve bu doğrultuda ekip ruhunu\r\n güçlendirici kurumsal etkinliklerin planlanması, uygulanması ve takibini\r\n koordine etmek. \n c) Psikososyal desteğe\r\n ihtiyaç duyan çalışanın talebi halinde; gerekli yönlendirmeleri\r\n gerçekleştirmek, sürecin gizlilik esasları çerçevesinde takibini yapmak ve\r\n çalışanın işe uyum sürecini destekleyici faaliyetleri ilgili birimlerle\r\n koordinasyon içinde yürütmek. \n ç) Beyaz kod, hukuki yardım, psikososyal \r\n destek ve hizmetten çekilme kapsamındaki iş ve işlemleri, Bakanlıkça\r\n belirtilen usul ve esaslar doğrultusunda yürütmek. \n d) Görev alanı kapsamındaki eğitim programlarının\r\n hazırlanmasına ve yürütülmesine katkı sağlamak. \n e) 7 nci maddede sayılan\r\n bilgi vermeye ilişkin görevleri yerine getirmek. \n f) Hasta ve çalışan hakları komisyonu teşkil edilen\r\n sağlık kurum ve kuruluşlarında komisyonun sekretaryasını yürütmek. \n Hasta ve çalışan hakları iletişim birimi\r\n sorumlusunun nitelikleri ve görevlendirilme usulü Bakanlıkça belirlenir. \n Hasta ve çalışan hakları komisyonu \n Madde 42/E- 200 ve üstü yatak bulunan hastaneler\r\n ile 50 ve üstü ünit bulunan ağız ve diş sağlığı\r\n tesislerinde hasta ve çalışan hakları iletişim birimlerince çözülemeyen\r\n başvuruları değerlendirmek, karara bağlamak, öneri sunmak ve düzeltici\r\n iyileştirici faaliyetleri belirlemek üzere hasta ve çalışan hakları\r\n komisyonu kurulur. Birden fazla başhekimliği bulunan şehir hastanelerinde\r\n koordinatör başhekimliğe bağlı bir hasta ve çalışan hakları komisyonu\r\n oluşturulur. Hasta ve çalışan hakları komisyonu bulunmayan sağlık kurum ve\r\n kuruluşlarında hasta ve çalışan hakları iletişim birimlerince çözülemeyen\r\n başvurular, hasta ve çalışan hakları kurulunda görüşülür. \n Hasta ve çalışan hakları komisyonu, sağlık kurum ve\r\n kuruluşu üst yöneticisi tarafından görevlendirilecek bir yardımcısı\r\n başkanlığında aşağıdaki üyelerden oluşur: \n a) Hasta ve çalışan hakları iletişim birimi\r\n sorumlusu. \n b) Kalite yönetim sorumlusu. \n c) Hasta hakları derneklerinden, bulunmaması\r\n halinde tüketici derneklerinden bir temsilci. \n ç) Başvuru ile ilgili çalışanın varsa üyesi olduğu\r\n kamu kurumu niteliğindeki meslek kuruluşundan veya sendikadan bir temsilci. \n d) Hastanın şikâyet ettiği çalışanın birim\r\n yöneticisi. \n Hasta ve çalışan hakları komisyonunun görevleri\r\n şunlardır: \n a) Hasta ve çalışan hakları iletişim birimlerince\r\n çözülemeyen başvuruları hasta veya çalışan haklarına ilişkin etik ilkeler\r\n ve mevzuat doğrultusunda inceleyerek 30 gün içinde ihlal, tavsiye veya ret\r\n kararı vermek ya da nihai karar verilemeyen başvuruları aynı süre içinde\r\n hasta ve çalışan hakları il koordinatörlüğüne göndermek. \n b) İhlal ve tavsiye kararlarını sağlık kurum ve\r\n kuruluşu yönetimine bildirmek. \n c) Başvuruları altı ayda bir analiz ederek tekrar\r\n eden sorunlu alanları belirlemek ve bunların giderilmesine yönelik tavsiye\r\n kararını sağlık kurum ve kuruluşu yönetimine sunmak. \n Komisyon kararlarına 10 gün içinde itiraz\r\n edilebilir. İtirazlar, değerlendirilmek üzere hasta ve çalışan hakları\r\n kuruluna iletilir. \n Hasta ve çalışan hakları komisyonunun çalışma\r\n usulleri, Bakanlıkça belirlenir. \n Hasta ve çalışan hakları il koordinatörlüğü \n Madde 42/F- İl sağlık müdürlüğü bünyesinde; hasta\r\n ve çalışan hakları uygulamalarının il genelinde yürütülmesini sağlamak ve\r\n koordine etmek üzere hasta ve çalışan hakları il koordinatörlüğü kurulur. \n Hasta ve çalışan hakları il koordinatörlüğünün\r\n görevleri şunlardır: \n a) Hasta ve çalışan hakları kurulunun sekretarya\r\n hizmetlerini yürütmek. \n b) Hasta ve çalışan hakları uygulamalarını koordine\r\n etmek, rehberlik yapmak, uygulamaları yerinde izlemek ve değerlendirmek;\r\n ihlale sebep olabilecek hususları yerinde incelemek veya inceletmek. \n c) Hasta ve çalışan hakları ile ilgili seminer,\r\n toplantı ve eğitim düzenlemek. \n ç) Cumhurbaşkanlığı İletişim Merkezi, Sağlık\r\n Bakanlığı İletişim Merkezi ve Hasta ve Çalışan Hakları Başvuru Sistemi\r\n üzerinden yapılan başvuruların koordinasyonunu sağlamak. \n d) Doğrudan hasta ve çalışan hakları il\r\n koordinatörlüğüne yapılan başvuruları hasta ve çalışan hakları iletişim\r\n birimine göndermek veya başvurunun niteliği ile çalışanın gizliliği ve\r\n güvenliğini dikkate alarak hasta ve çalışan hakları kurulunun gündemine\r\n almak. \n e) Hasta ve çalışan hakları iletişim birimi\r\n sorumluları ile birlikte yılda en az iki kez izleme ve değerlendirme\r\n toplantısı düzenlemek. \n f) Hasta ve çalışan hakları\r\n iletişim birimlerinden gelen başvuru verilerini, hasta ve çalışan hakları\r\n komisyon ve kurul kararlarını, çalışan haklarına ilişkin tekrar eden\r\n başvuru konularını, psikososyal riskleri,\r\n hizmetten çekilme ve hukuki yardım süreçleri ile düzeltici ve iyileştirici\r\n faaliyetlerin uygulanma durumlarını analiz ederek sistemsel sorunlara ve\r\n iyileştirme önerilerine de yer verilen raporu her yıl aralık ayı içinde il\r\n sağlık müdürüne ve Sağlık Hizmetleri Genel Müdürlüğüne sunmak, gerekli\r\n görülen hususlarda ilgili sağlık kurum ve kuruluşlarına geri bildirimde\r\n bulunmak. \n Hasta ve çalışan hakları kurulu \n Madde 42/G- İl sağlık müdürlüğü bünyesinde, sağlık\r\n kurum ve kuruluşlarının hasta ve çalışan hakları iletişim birimlerinden\r\n veya hasta ve çalışan hakları komisyonlarından gelen başvuru ve itirazları\r\n incelemek ve karara bağlamak üzere hasta ve çalışan hakları kurulu\r\n oluşturulur. \n İl sağlık müdürlüğü ihtiyaca göre birden fazla\r\n kurul oluşturabilir. \n Hasta ve çalışan hakları kurulu, il sağlık müdürü\r\n veya görevlendireceği bir hizmet başkanı ya da yardımcısı başkanlığında\r\n aşağıdaki üyelerden oluşur: \n a) Hasta ve çalışan hakları il koordinatörü. \n b) Sağlık hizmetlerinden sorumlu başkan ya da\r\n başkan yardımcısı. \n c) Kamu hastaneleri hizmetlerinden sorumlu başkan\r\n ya da başkan yardımcısı. \n ç) Personel hizmetlerinden sorumlu başkan ya da\r\n başkan yardımcısı. \n d) Başvuru ile ilgili çalışanın varsa üyesi olduğu\r\n kamu kurumu niteliğindeki meslek kuruluşundan veya sendikadan bir temsilci. \n e) Başvuru ile ilgili çalışanın görev yaptığı\r\n kurumun ildeki üst yöneticisi tarafından görevlendirilen bir kurum\r\n temsilcisi. \n f) İl sağlık müdürlüğünde görevli avukat. \n g) Hasta hakları derneklerinden bir temsilci, hasta\r\n hakları derneği yoksa ya da temsilci bildirmemişse tüketici derneklerinden\r\n bir temsilci. \n ğ) İldeki insan hakları kurulundan bir temsilci. \n h) Valilik tarafından belirlenecek bir vatandaş. \n Üçüncü fıkranın (g), (ğ) ve (h) bentlerinde sayılan\r\n üyeler çalışan hakları ile ilgili toplantılara, aynı fıkranın (b), (c) ve\r\n (ç) bentlerinde sayılan üyeler ise hasta hakları ile ilgili toplantılara\r\n katılamaz. Diğer üyeler toplantıların tamamına katılır. \n Hasta ve çalışan hakları kurulunun görevleri\r\n şunlardır: \n a) Komisyon bulunmayan sağlık kurum ve kuruluşlarındaki\r\n hasta ve çalışan hakları iletişim birimlerince çözülemeyen başvurular ile\r\n hasta ve çalışan hakları il koordinatörlüğünce gündeme alınan başvuruları,\r\n hasta ve çalışan haklarına ilişkin etik ilkeler ve mevzuat doğrultusunda\r\n inceleyerek 30 gün içinde ihlal, tavsiye veya ret kararı vermek. \n b) İhlal ve tavsiye kararlarını sağlık kurum ve\r\n kuruluşu yönetimine bildirmek. \n c) Hasta ve çalışan hakları komisyonu kararlarına\r\n yapılan itirazları değerlendirmek. \n ç) Hizmetten çekilme taleplerine ilişkin sağlık\r\n kurum ve kuruluşu yönetimince yapılan uygulamaların usule uygunluğunu\r\n ilgili mevzuat ve Bakanlık düzenlemeleri kapsamında değerlendirmek. \n Beşinci fıkranın (a) bendi uyarınca verilen\r\n kararlara, 10 gün içinde itiraz edilebilir. \n İtiraz üzerine verilen hasta ve çalışan hakları\r\n kurulu kararları kesindir. \n Kurulun çalışma usulleri, Bakanlıkça belirlenir.” \n MADDE 4- Aynı Yönetmeliğin 43 üncü maddesi aşağıdaki\r\n şekilde değiştirilmiştir. \n “Madde 43- Hasta ve çalışan haklarına yönelik\r\n başvuruların mevzuat çerçevesinde değerlendirilmesinde ve hasta ve çalışan\r\n hakları iletişim birimleri ile komisyonların mevzuata uygun işleyişinin\r\n sağlanmasında sağlık kurum veya kuruluşu üst yöneticisi, birinci derecede\r\n sorumludur. \n Sağlık kurum ve kuruluşları, hasta ve çalışan\r\n hakları komisyon ve kurul kararlarının gereğini yerine getirir ve yapılan\r\n işlemler sonucunda komisyon ve kurula bilgi verir. \n Bu Yönetmelik kapsamında yapılan başvurular\r\n nedeniyle hiçbir hasta veya çalışan olumsuz bir muameleye tabi tutulamaz. \n Çalışanlar ile ilgili aşağıdaki ilkelere uyulması\r\n sağlık kurum ve kuruluşunun sorumluluğundadır: \n a) Çalışana hakkaniyet ve eşitlik içinde davranmak,\r\n mesleki saygınlığını ve insan onurunu korumak. \n b) Çalışanın mesleki bilgi, bilimsel gereklilik ve\r\n etik ilkeler doğrultusunda karar verme ve sağlık hizmeti sunma\r\n bağımsızlığına saygı göstermek, bu süreçte mesleki değerlendirmelerini\r\n etkileyebilecek baskı ve müdahalelere karşı gerekli tedbirleri almak. \n c) İş sağlığı ve güvenliği açısından gerekli\r\n tedbirleri almak. \n ç) Çalışanın, psikososyal \r\n anlamda karşılaşabileceği risklerin önlenmesi ve çalışma barışının\r\n korunmasına yönelik gerekli tedbirleri almak. \n d) Çalışanın görev yükü, nöbet ve mesai süresi\r\n dikkate alınarak gerekli planlamaları yapmak ve çalışma düzenini sağlamak. \n e) Çalışana; mesleki gelişimini, bilimsel\r\n etkinliklere katılımını ve güncel bilgi ile uygulamalara erişimini destekleyecek\r\n eğitim ve gelişim fırsatları sağlamak. \n f) Çalışanın, motivasyonunu artırmak amacıyla\r\n çalışma ortamına ilişkin görüşlerini alarak imkânlar dahilinde \r\n karar alma süreçlerine katılımını sağlamak. \n g) Sağlıkta şiddeti önleme programı oluşturmak ve\r\n bu program kapsamında belirlenen faaliyetleri gerçekleştirmek, gerçekleşen\r\n veya ramak kala olaylar sonrası psikososyal \r\n destek sağlamak, hukuki yardım süreçlerini takip etmek, kök neden analizi\r\n yapmak ve gerekli iyileştirici düzenlemeleri yapmak. \n ğ) Gerçekleştirilen düzeltici ve iyileştirici\r\n faaliyetlerin etkinliğini en az altı ayda bir değerlendirmek ve kayıt\r\n altına almak. \n h) Hasta-çalışan ve çalışan-çalışan iletişimi,\r\n hukuki sorumluluk, etik, hasta ve çalışan hakları, psikososyal \r\n riskler, sağlıkta şiddetin önlenmesi, beyaz kod, hukuki yardım ve hizmetten\r\n çekilme konularında çalışanlarına yılda en az bir kez eğitim düzenlemek.” \n MADDE 5- Aynı Yönetmeliğe 43 üncü maddesinden sonra gelmek\r\n üzere aşağıdaki maddeler eklenmiştir. \n “Çalışan hakları \n Madde 43/A- Sağlık kurum ve kuruluşlarında\r\n çalışanlar; ulusal mevzuat ve uluslararası sözleşmeler ile tanımlanan\r\n özlük, mesleki güvenlik ve sağlık, sendikal, psikososyal ,\r\n mesleki gelişim ve eğitim, gizlilik ve mahremiyet haklarına sahiptir. Bu\r\n haklara ilişkin uygulamalar, ilgili mevzuat hükümleri doğrultusunda\r\n düzenlenir ve yürütülür. \n Hizmetten çekilme \n Madde 43/B- Sağlık hizmeti sunumu sırasında veya bu\r\n görevlerden dolayı kendisine fiziksel ya da psikolojik şiddet uygulanmış\r\n çalışan, acil verilmesi gereken hizmetler hariç olmak üzere hizmetten\r\n çekilme talebinde bulunabilir. Bu talep, kurumun üst yöneticisi veya\r\n görevlendireceği bir yöneticiye sözlü veya yazılı olarak bildirilir. \n Bildirim üzerine yetkili yönetici, olayı derhal\r\n değerlendirerek hizmetten çekilme talebinin uygun olup olmadığı hakkında\r\n gecikmeksizin karar verir. \n Yetkili yönetici, hizmetten çekilme talebini uygun\r\n bulduğu takdirde hastanın sağlık hizmeti almasına ve tedavisinin devamına\r\n yönelik tedbirler ile güvenlik tedbirlerini alır. Bu kapsamda hastanın\r\n sağlık hizmetini devam ettirecek yeni sağlık çalışanını belirler, kurum\r\n içinde bunun mümkün olmaması halinde hastanın hizmet alabileceği başka bir\r\n sağlık kurumuna sevkini ve hizmet alımını sağlar. Hizmetten çekilen\r\n çalışan, hastaya ait bilgi ve belgeleri hastayı devralan çalışana iletir.\r\n Bu süreçte hastanın tedavisi aksatılmaz. \n Hizmetten çekilme talebinin uygun bulunamadığı\r\n durumlarda, hasta ve çalışanın güvenliğini sağlamaya yönelik tüm tedbirler\r\n alınır. \n Hukuki yardım \n Madde 43/C- Bakanlık ve bağlı kuruluşlarında sağlık\r\n hizmeti sunumunda görev alan çalışanlar ile sağlık hizmetinin sevki,\r\n idaresi, güvenliği ve desteklenmesinde görev alan diğer çalışanlara karşı\r\n hizmetin sunumu sırasında veya bu görevlerinden dolayı işlenen suçlarda,\r\n suçtan zarar görenin ya da kanuni mirasçısının talebi üzerine hukuki yardım\r\n yapılır. \n Hukuki yardım, Bakanlığı temsile yetkili avukat ve\r\n hukuk müşavirleri tarafından sağlanır. Avukat ve hukuk müşavirleri akdi vekalet ilişkisi ve vekaletname olmaksızın ilgili\r\n çalışanı temsil eder. Temsil yetkisi, birinci fıkra kapsamında\r\n gerçekleştirilen ceza soruşturması ve kovuşturması sırasında yapılan\r\n işlemler ile adli yargı mercilerince hükmedilecek kanuni vekalet \r\n ücretinin tahsil ve talebine yönelik işlemlerle sınırlıdır.” \n MADDE 6- Aynı Yönetmeliğin geçici 1 inci maddesi\r\n yürürlükten kaldırılmıştır. \n MADDE 7- Aynı Yönetmeliğe aşağıdaki geçici madde\r\n eklenmiştir. \n “Sağlık kurum ve kuruluşlarının birim ve komisyon\r\n hükümlerine uyumu \n GEÇİÇİ MADDE 2- Sağlık kurum ve kuruluşları, 42/D\r\n ve 42/E maddeleri hükümlerine bu maddenin yayımı tarihinden itibaren altı\r\n ay içinde uyum sağlar. Bu süre Bakanlıkça altı ay uzatılabilir.” \n MADDE 8- Bu Yönetmelik yayımı tarihinde yürürlüğe girer. \n MADDE 9- Bu Yönetmelik hükümlerini Sağlık Bakanı yürütür."
+  },
+  {
+   "n": 3,
+   "file": "Resmi_Gazete_20261230-3.htm",
+   "official_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-3.htm",
+   "issuer": "Ticaret Bakanlığından",
+   "title": "ODA VE BORSA ÜYELERİNE VERİLECEK DİSİPLİN VE PARA CEZALARI İLE DİSİPLİN KURULU VE YÜKSEK DİSİPLİN KURULU HAKKINDA YÖNETMELİKTE DEĞİŞİKLİK YAPILMASINA DAİR YÖNETMELİK",
+   "energy": false,
+   "method": "htm",
+   "chars": 828,
+   "verification": {
+    "passes": 1,
+    "unconfirmed_numbers": [],
+    "note": "HTML metin — doğrudan okunur"
+   },
+   "decisions": [],
+   "text": "30 Aralık 2026 ÇARŞAMBA \n Resmî Gazete \n Sayı : 33476 \n YÖNETMELİK \n Ticaret Bakanlığından: \n ODA VE BORSA\r\n ÜYELERİNE VERİLECEK DİSİPLİN VE PARA CEZALARI \n İLE DİSİPLİN KURULU VE YÜKSEK DİSİPLİN KURULU \n HAKKINDA YÖNETMELİKTE DEĞİŞİKLİK \n YAPILMASINA DAİR YÖNETMELİK \n MADDE 1- 2/3/2005 tarihli ve 25743 sayılı Resmî Gazete’de yayımlanan\r\n Oda ve Borsa Üyelerine Verilecek Disiplin ve Para Cezaları ile Disiplin\r\n Kurulu ve Yüksek Disiplin Kurulu Hakkında Yönetmeliğin 30 uncu maddesinin\r\n birinci fıkrasında yer alan “Yüksek Disiplin Kurulu,” ibaresinden sonra\r\n gelmek üzere “Kanunun 85 inci maddesi uyarınca” ibaresi eklenmiş ve aynı\r\n fıkrada yer alan “dört yıl için” ibaresi yürürlükten kaldırılmıştır. \n MADDE 2- Bu Yönetmelik yayımı tarihinde yürürlüğe girer. \n MADDE 3- Bu Yönetmelik hükümlerini Ticaret Bakanı yürütür."
+  },
+  {
+   "n": 4,
+   "file": "Resmi_Gazete_20261230-4.htm",
+   "official_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-4.htm",
+   "issuer": "",
+   "title": "",
+   "energy": false,
+   "method": "htm",
+   "chars": 4622,
+   "verification": {
+    "passes": 1,
+    "unconfirmed_numbers": [],
+    "note": "HTML metin — doğrudan okunur"
+   },
+   "decisions": [],
+   "text": "30 Aralık 2026 ÇARŞAMBA \n Resmî Gazete \n Sayı : 33476 \n YÖNETMELİK \n Türkiye Odalar ve Borsalar Birliğinden: \n TÜRKİYE ODALAR\r\n VE BORSALAR BİRLİĞİ GENEL KURUL \n ÇALIŞMA ESASLARI YÖNETMELİĞİNDE DEĞİŞİKLİK \n YAPILMASINA DAİR YÖNETMELİK \n MADDE 1- 12/9/2005 tarihli ve 25934 sayılı Resmî Gazete’de yayımlanan\r\n Türkiye Odalar ve Borsalar Birliği Genel Kurul Çalışma Esasları\r\n Yönetmeliğinin 4 üncü maddesinde yer alan “Görev dönemi” tanımı aşağıdaki\r\n şekilde değiştirilmiş, “Onur üyeleri” tanımından sonra gelmek üzere\r\n aşağıdaki tanım eklenmiş ve “Esas komisyonlar” ve “Geçici komisyonlar”\r\n tanımları yürürlükten kaldırılmıştır. \n “Görev dönemi: Oda ve borsa meclislerince seçilen\r\n Genel Kurul delegelerinin Kanunun 85 inci maddesi uyarınca yapılacak Genel\r\n Kurulla başlayan ve bir sonraki aynı mahiyetteki Genel Kurula kadar devam\r\n eden görev süresini,” \n “Komisyon: Genel Kurul tarafından belirli konularda\r\n görev yapmak üzere kurulan esas ve geçici komisyonları,” \n MADDE 2- Aynı Yönetmeliğin 5 inci maddesinde yer alan “oda\r\n ve borsa meclislerinin kendi üyeleri arasından dört yıl için seçtikleri\r\n delegeler ile oda ve borsa yönetim kurulu başkanlarından” ibaresi “görev\r\n dönemi için seçilen ve 6 ncı maddede belirtilen\r\n delegelerden” şeklinde değiştirilmiştir. \n MADDE 3- Aynı Yönetmeliğin 7 nci \r\n maddesinin birinci fıkrası aşağıdaki şekilde değiştirilmiştir. \n “Genel Kurul delegeliği sıfatı, aşağıdaki hallerde\r\n kaybedilir: \n a) Genel Kurul delegeliğinden istifa. \n b) Delegenin vefatı. \n c) Oda ve borsa organlarına seçilebilme\r\n yeterliliğinin kaybedilmesi.” \n MADDE 4- Aynı Yönetmeliğin 9 uncu maddesinin birinci fıkrası\r\n aşağıdaki şekilde değiştirilmiştir. \n “Delege seçimlerinin kesinleşmesini müteakip on beş\r\n gün içinde delegelerle ilgili bilgi ve fotoğraflar Birliğe gönderilir. Bu\r\n delegelerde meydana gelecek değişiklikler de on beş gün içinde aynı usulle\r\n Birliğe bildirilir.” \n MADDE 5- Aynı Yönetmeliğin 10 uncu maddesinin ikinci fıkrası\r\n aşağıdaki şekilde değiştirilmiştir. \n “Genel Kurul Başkanları, görev\r\n döneminin ilk yılında; belirlendiği günden ertesi olağan Genel Kurul\r\n toplantısının sonuna kadar, görev döneminin ikinci ve üçüncü yıllarında;\r\n belirlenen sıraya göre, bir önceki olağan Genel Kurul toplantısının bittiği\r\n günü takip eden günden ertesi olağan Genel Kurul toplantısının sonuna\r\n kadar, görev döneminin son yılında; bir önceki olağan Genel Kurul\r\n toplantısının bittiği günü takip eden günden, bir sonraki görev döneminin\r\n ilk yılında Genel Kurul Başkanlığı yapacak konsey başkanının belirlendiği\r\n güne kadar görev yaparlar.” \n MADDE 6- Aynı Yönetmeliğin 17 nci \r\n maddesinin ikinci fıkrası aşağıdaki şekilde değiştirilmiştir. \n “Esas komisyonlar en çok dokuz üyeden oluşur. Aynı\r\n sayıda yedek üye seçilir. Esas komisyonların görev süresi, Kanunun 85 inci\r\n maddesi uyarınca yapılacak Genel Kurulu takip eden gün başlar, bir sonraki\r\n aynı mahiyetteki Genel Kurulun bittiği tarihte sona erer. Ancak, o Genel\r\n Kurulda Birlik Yönetim Kurulu ibra edilmediği takdirde, sadece Hesapları\r\n İnceleme Komisyonunun sorumluluğu devam eder.” \n MADDE 7- Aynı Yönetmeliğin 29 uncu maddesinin birinci\r\n fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir. \n “a) Genel Kurul delegeliği sıfatını kaybetmek.” \n MADDE 8- Aynı Yönetmeliğin 47 nci \r\n maddesinin başlığı “Kurullar ve geçici komisyonlar” şeklinde değiştirilmiş\r\n ve aynı maddeye aşağıdaki fıkra eklenmiştir. \n “Genel Kurul, esas ve geçici komisyonlar haricinde\r\n belirli konularda çalışmak üzere kurullar oluşturabilir. Kurulların\r\n kuruluşu, işleyişi ve süresi Genel Kurulca alınacak kararda belirlenir.” \n MADDE 9- Aynı Yönetmeliğin 49 uncu maddesinin birinci\r\n fıkrasında yer alan “her yıl Mayıs ayı içinde” ibaresi “yılın başından\r\n itibaren Mayıs ayının sonuna kadar” şeklinde değiştirilmiştir. \n MADDE 10-\r\n Aynı Yönetmeliğin 50 nci maddesine aşağıdaki fıkra eklenmiştir. \n “Genel Kurul toplantısının yeri, tarihi, saati ve\r\n gündemi en az otuz gün öncesinden Türkiye Ticaret Sicili Gazetesinde ilan\r\n edilir ve Genel Kurul toplantısı tarihine kadar yayımda kalacak şekilde\r\n Birlik resmî internet sitesinde duyurulur.” \n MADDE 11-\r\n Aynı Yönetmeliğin 55 inci maddesi\r\n aşağıdaki şekilde değiştirilmiştir. \n “Madde 55- Gündemin ve Genel Kurul Başkanı\r\n tarafından gerekli görülecek diğer evrakın eklendiği davetiyeler, Genel\r\n Kurul delegelerine ulaştırılmak üzere oda veya borsalara toplantı\r\n tarihinden en az on beş gün önce gönderilir.” \n MADDE 12-\r\n Bu Yönetmelik yayımı tarihinde\r\n yürürlüğe girer. \n MADDE 13-\r\n Bu Yönetmelik hükümlerini Türkiye\r\n Odalar ve Borsalar Birliği Başkanı yürütür."
+  },
+  {
+   "n": 5,
+   "file": "Resmi_Gazete_20261230-5.htm",
+   "official_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-5.htm",
+   "issuer": "",
+   "title": "",
+   "energy": false,
+   "method": "htm",
+   "chars": 1523,
+   "verification": {
+    "passes": 1,
+    "unconfirmed_numbers": [],
+    "note": "HTML metin — doğrudan okunur"
+   },
+   "decisions": [],
+   "text": "30 Aralık 2026 ÇARŞAMBA \n Resmî Gazete \n Sayı : 33476 \n YÖNETMELİK \n Türkiye Odalar ve Borsalar Birliğinden: \n TÜRKİYE ODALAR\r\n VE BORSALAR BİRLİĞİ İLE ODALAR VE BORSALAR \n ORGAN SEÇİMLERİ HAKKINDA YÖNETMELİKTE DEĞİŞİKLİK \n YAPILMASINA\r\n DAİR YÖNETMELİK \n MADDE 1- 19/1/2005 tarihli ve 25705 sayılı Resmî Gazete’de yayımlanan\r\n Türkiye Odalar ve Borsalar Birliği ile Odalar ve Borsalar Organ Seçimleri\r\n Hakkında Yönetmeliğin 10 uncu maddesinin birinci fıkrasında yer alan “Mayıs\r\n ayı içinde” ibaresi “yılın başından itibaren mayıs ayının sonuna kadar”\r\n şeklinde, üçüncü fıkrasında yer alan “üyeleri ile Genel Kurul\r\n delegelerinin” ibaresi “üyelerinin” şeklinde değiştirilmiş ve altıncı\r\n fıkrası aşağıdaki şekilde değiştirilmiştir. \n “Birlikte; Birlik Başkanı ile Yönetim Kurulu,\r\n konsey ve Yüksek Disiplin Kurulu üyelerinin görev süreleri Kanunda\r\n belirtilen görev sürelerine bağlı olmaksızın Kanunun 85 inci maddesi\r\n uyarınca yapılacak seçimlerin kesinleşmesiyle başlar ve bir sonraki\r\n seçimlerin kesinleşmesine kadar devam eder.” \n MADDE 2- Aynı Yönetmeliğin 30 uncu maddesinde yer alan “dört\r\n yıl için” ibaresi yürürlükten kaldırılmıştır. \n MADDE 3- Aynı Yönetmeliğin 31 inci maddesinde yer alan “dört\r\n yıl için” ibaresi yürürlükten kaldırılmıştır. \n MADDE 4- Aynı Yönetmeliğin 32 nci \r\n maddesinde yer alan “dört yıl için” ibaresi yürürlükten kaldırılmıştır. \n MADDE 5- Bu Yönetmelik yayımı tarihinde yürürlüğe girer. \n MADDE 6- Bu Yönetmelik hükümlerini Türkiye Odalar ve\r\n Borsalar Birliği Başkanı yürütür."
+  },
+  {
+   "n": 6,
+   "file": "Resmi_Gazete_20261230-6.htm",
+   "official_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-6.htm",
+   "issuer": "",
+   "title": "",
+   "energy": false,
+   "method": "htm",
+   "chars": 1482,
+   "verification": {
+    "passes": 1,
+    "unconfirmed_numbers": [],
+    "note": "HTML metin — doğrudan okunur"
+   },
+   "decisions": [],
+   "text": "30 Aralık 2026 ÇARŞAMBA \n Resmî Gazete \n Sayı : 33476 \n TEBLİĞ \n Çevre, Şehircilik ve İklim Değişikliği Bakanlığı\r\n (İklim Değişikliği Başkanlığı)’ndan: \n 7552 SAYILI\r\n İKLİM KANUNU UYARINCA UYGULANACAK \n İDARİ PARA CEZALARINA İLİŞKİN TEBLİĞ \n (2027/1) \n 2/7/2025 tarihli ve 7552 sayılı İklim Kanununun 14\r\n üncü maddesinde, Kanuna aykırılık halinde uygulanacak idari para cezaları\r\n belirlenmiştir. \n 30/3/2005 tarihli ve 5326 sayılı Kabahatler\r\n Kanununun 17 nci maddesinin yedinci fıkrasında idari para cezalarının her\r\n takvim yılı başından geçerli olmak üzere o yıl için 4/1/1961 tarihli ve 213\r\n sayılı Vergi Usul Kanununun mükerrer 298 inci maddesi hükümleri uyarınca\r\n tespit ve ilan edilen yeniden değerleme oranında artırılmak suretiyle\r\n uygulanacağı ve bu şekilde yapılacak hesaplamalarda bir Türk Lirasının\r\n küsurunun dikkate alınmayacağı hükmü yer almaktadır. \n Hazine ve Maliye Bakanlığı tarafından hazırlanarak\r\n 24/11/2026 tarihli ve 33440 sayılı Resmî Gazete’de yayımlanan Vergi Usul\r\n Kanunu Genel Tebliği (Sıra No: 599) uyarınca 2026 yılı için yeniden\r\n değerleme oranı %27,83 olarak tespit ve ilan edilmiştir. \n Bu kapsamda, 7552 sayılı Kanunun 14 üncü maddesinde\r\n ve 7552 sayılı Kanun hükümleri kapsamında 27/8/2026 tarihli ve 33353 sayılı\r\n Resmî Gazete’de yayımlanan Türkiye Emisyon Ticaret Sistemi Yönetmeliğinde\r\n yer alan para cezaları 1/1/2027 tarihinden itibaren aşağıda belirtilen\r\n miktarlarda uygulanacaktır. \n Tebliğ olunur. \n Eki için tıklayınız."
+  },
+  {
+   "n": 7,
+   "file": "Resmi_Gazete_20261230-7.htm",
+   "official_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-7.htm",
+   "issuer": "Enerji ve Tabii Kaynaklar Bakanlığından",
+   "title": "YETKİ BELGESİ VE SERTİFİKA BEDELLERİ HAKKINDA TEBLİĞ (SIRA NUMARASI:",
+   "energy": true,
+   "method": "htm",
+   "chars": 1083,
+   "verification": {
+    "passes": 1,
+    "unconfirmed_numbers": [],
+    "note": "HTML metin — doğrudan okunur"
+   },
+   "decisions": [],
+   "text": "30 Aralık 2026 ÇARŞAMBA \n Resmî Gazete \n Sayı : 33476 \n TEBLİĞ \n Enerji ve Tabii Kaynaklar Bakanlığından: \n YETKİ BELGESİ\r\n VE SERTİFİKA BEDELLERİ HAKKINDA TEBLİĞ \n (SIRA NUMARASI:\r\n 2027/1) \n Amaç ve\r\n kapsam \n MADDE 1- (1) 18/4/2007 tarihli ve 5627 sayılı Enerji\r\n Verimliliği Kanununun 4 üncü maddesinin üçüncü fıkrasının (e) bendi ve\r\n 27/10/2011 tarihli ve 28097 sayılı Resmî Gazete’de yayımlanan Enerji\r\n Kaynaklarının ve Enerjinin Kullanımında Verimliliğin Artırılmasına Dair\r\n Yönetmeliğin 7 nci maddesinin birinci fıkrası kapsamında 2027 yılında\r\n yürütülecek yetkilendirme ve sertifikalandırma çalışmaları ile ilgili\r\n bedeller Ek-1’deki şekilde yeniden belirlenmiştir. \n Yürürlükten\r\n kaldırılan tebliğ \n MADDE 2- (1) 9/1/2026 tarihli ve 33132 sayılı Resmî\r\n Gazete’de yayımlanan Yetki Belgesi ve Sertifika Bedelleri Hakkında Tebliğ\r\n (Sıra Numarası: 2026/2) yürürlükten kaldırılmıştır. \n Yürürlük \n MADDE 3- (1) Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer. \n Yürütme \n MADDE 4- (1) Bu Tebliğ hükümlerini Enerji ve Tabii Kaynaklar\r\n Bakanı yürütür. \n Eki için tıklayınız."
+  },
+  {
+   "n": 8,
+   "file": "Resmi_Gazete_20261230-8.htm",
+   "official_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-8.htm",
+   "issuer": "Enerji ve Tabii Kaynaklar Bakanlığından",
+   "title": "5627 SAYILI ENERJİ VERİMLİLİĞİ KANUNUNUN 10 UNCU MADDESİNE GÖRE 2027 YILINDA UYGULANACAK OLAN İDARİ PARA CEZALARINA İLİŞKİN TEBLİĞ (SIRA NUMARASI: 2027/2)",
+   "energy": true,
+   "method": "htm",
+   "chars": 1066,
+   "verification": {
+    "passes": 1,
+    "unconfirmed_numbers": [],
+    "note": "HTML metin — doğrudan okunur"
+   },
+   "decisions": [],
+   "text": "30 Aralık 2026 ÇARŞAMBA \n Resmî Gazete \n Sayı : 33476 \n TEBLİĞ \n Enerji ve Tabii Kaynaklar Bakanlığından: \n 5627 SAYILI\r\n ENERJİ VERİMLİLİĞİ KANUNUNUN 10 UNCU MADDESİNE GÖRE \n 2027 YILINDA UYGULANACAK OLAN İDARİ PARA CEZALARINA\r\n İLİŞKİN \n TEBLİĞ (SIRA\r\n NUMARASI: 2027/2) \n Amaç ve\r\n kapsam \n MADDE 1- (1) 18/4/2007 tarihli ve\r\n 5627 sayılı Enerji Verimliliği Kanununun 10 uncu maddesinde düzenlenmiş\r\n olan idari para cezaları, 2026 yılı yeniden değerleme oranı olan %27,83\r\n (yirmi yedi virgül seksen üç) oranında artırılarak ekteki tabloda yer\r\n aldığı gibi uygulanacaktır. \n Yürürlükten\r\n kaldırılan tebliğ \n MADDE 2- (1) 31/12/2025 tarihli ve\r\n 33124 sayılı Resmî Gazete’de yayımlanan 5627 Sayılı Enerji Verimliliği\r\n Kanununun 10 uncu Maddesine Göre 2026 Yılında Uygulanacak Olan İdari Para Cezalarına\r\n İlişkin Tebliğ (Sıra Numarası: 2026/1) yürürlükten kaldırılmıştır. \n Yürürlük \n MADDE 3- (1) Bu Tebliğ 1/1/2027 \r\n tarihinde yürürlüğe girer. \n Yürütme \n MADDE 4- (1) Bu Tebliğ hükümlerini Enerji ve Tabii\r\n Kaynaklar Bakanı yürütür. \n Eki için tıklayınız."
+  },
+  {
+   "n": 9,
+   "file": "Resmi_Gazete_20261230-9.htm",
+   "official_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-9.htm",
+   "issuer": "",
+   "title": "",
+   "energy": false,
+   "method": "htm",
+   "chars": 799,
+   "verification": {
+    "passes": 1,
+    "unconfirmed_numbers": [],
+    "note": "HTML metin — doğrudan okunur"
+   },
+   "decisions": [],
+   "text": "30 Aralık 2026 ÇARŞAMBA \n Resmî Gazete \n Sayı : 33476 \n TEBLİĞ \n Hazine ve Maliye Bakanlığı (Gelir İdaresi\r\n Başkanlığı)’ ndan : \n 2027 YILI\r\n SERBEST MUHASEBECİLİK, SERBEST MUHASEBECİ \n MALİ MÜŞAVİRLİK VE YEMİNLİ MALİ MÜŞAVİRLİK \n ASGARİ ÜCRET\r\n TARİFESİ \n Konu \n MADDE 1- (1) 3568 sayılı Serbest Muhasebeci Mali Müşavirlik\r\n ve Yeminli Mali Müşavirlik Kanununun 46 ncı \r\n maddesi ile 2/1/1990 tarihli ve 20390 sayılı Resmî\r\n Gazete’de yayımlanan Serbest Muhasebeci, Serbest Muhasebeci Mali Müşavir ve\r\n Yeminli Mali Müşavir Ücretlerinin Esasları Hakkında Yönetmelik hükümleri\r\n uyarınca hazırlanan ve 2027 yılında meslek mensuplarınca uygulanacak olan\r\n asgari ücret tarifesi ekte yer almaktadır. \n Yürürlük \n MADDE 2- (1) Bu Tarife 1/1/2027 \r\n tarihinde yürürlüğe girer. \n Ekleri için tıklayınız."
+  },
+  {
+   "n": 10,
+   "file": "Resmi_Gazete_20261230-10.htm",
+   "official_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-10.htm",
+   "issuer": "Ticaret Bakanlığından",
+   "title": "GÜMRÜK MÜŞAVİRLİĞİ VE YETKİLENDİRİLMİŞ GÜMRÜK MÜŞAVİRLİĞİ ASGARİ ÜCRET TARİFESİNE İLİŞKİN TEBLİĞDE DEĞİŞİKLİK YAPILMASINA DAİR TEBLİĞ",
+   "energy": false,
+   "method": "htm",
+   "chars": 825,
+   "verification": {
+    "passes": 1,
+    "unconfirmed_numbers": [],
+    "note": "HTML metin — doğrudan okunur"
+   },
+   "decisions": [],
+   "text": "30 Aralık 2026 ÇARŞAMBA \n Resmî Gazete \n Sayı : 33476 \n TEBLİĞ \n Ticaret Bakanlığından: \n GÜMRÜK MÜŞAVİRLİĞİ\r\n VE YETKİLENDİRİLMİŞ GÜMRÜK MÜŞAVİRLİĞİ \n ASGARİ ÜCRET TARİFESİNE İLİŞKİN TEBLİĞDE DEĞİŞİKLİK \n YAPILMASINA\r\n DAİR TEBLİĞ \n MADDE 1- 30/12/2015 tarihli ve 29578 sayılı Resmî Gazete’de\r\n yayımlanan Gümrük Müşavirliği ve Yetkilendirilmiş Gümrük Müşavirliği Asgari\r\n Ücret Tarifesine İlişkin Tebliğin 5 inci maddesinin birinci fıkrasının (b)\r\n bendinde yer alan “% 20” ibaresi “% 15” şeklinde, (ç) bendinde yer alan\r\n “78.000” ibaresi “101.400” ve “26.000” ibaresi “33.800” şeklinde\r\n değiştirilmiştir. \n MADDE 2- Aynı Tebliğin Ek-1 ve Ek-2’si ekteki şekilde\r\n değiştirilmiştir. \n MADDE 3- Bu Tebliğ 1/1/2027 tarihinde yürürlüğe girer. \n MADDE 4- Bu Tebliğ hükümlerini Ticaret Bakanı yürütür. \n Ekleri için tıklayınız."
+  },
+  {
+   "n": 11,
+   "file": "Resmi_Gazete_20261230-11.pdf",
+   "official_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-11.pdf",
+   "issuer": "Özelleştirme İdaresi Başkanlığından",
+   "title": "KARAR",
+   "energy": false,
+   "method": "glyph",
+   "chars": 287,
+   "verification": {
+    "passes": 3,
+    "glyphs_unanimous": "78/79",
+    "ocr_pages": [],
+    "unconfirmed_numbers": [],
+    "note": ""
+   },
+   "decisions": [],
+   "text": "30 Aralık 2026 ÇARŞAMBA Resmi Gazete Sayı : 33476\nTEBLİĞLER\nÖzelleştirme İdaresi Başkanlığından:\nKARAR\nTarih : 29/12/2026\nKarar No : 2026/ÖİB-K-47\nKonu : Taşınmaz Satışı\n�� � ��\nÖzelleştirme İdaresi Başkanlığından:\nKARAR\nTarih : 29/12/2026\nKarar No : 2026/ÖİB-K-48\nKonu : Taşınmaz Satışı"
+  },
+  {
+   "n": 12,
+   "file": "Resmi_Gazete_20261230-12.htm",
+   "official_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-12.htm",
+   "issuer": "Sivil Havacılık Genel Müdürlüğünden",
+   "title": "2920 SAYILI TÜRK SİVİL HAVACILIK KANUNU UYARINCA VERİLECEK İDARİ PARA CEZALARINA İLİŞKİN TEBLİĞ",
+   "energy": false,
+   "method": "htm",
+   "chars": 1383,
+   "verification": {
+    "passes": 1,
+    "unconfirmed_numbers": [],
+    "note": "HTML metin — doğrudan okunur"
+   },
+   "decisions": [],
+   "text": "30 Aralık 2026 ÇARŞAMBA \n Resmî Gazete \n Sayı : 33476 \n TEBLİĞ \n Sivil Havacılık Genel Müdürlüğünden: \n 2920 SAYILI\r\n TÜRK SİVİL HAVACILIK KANUNU UYARINCA VERİLECEK \n İDARİ PARA CEZALARINA İLİŞKİN TEBLİĞ \n (2027/1) \n 14/10/1983 tarihli ve 2920 sayılı Türk Sivil\r\n Havacılık Kanununun 143 üncü ve 144 üncü maddelerinde, Kanuna aykırı\r\n davranışta bulunanlara uygulanacak idari para cezaları belirlenmiştir. \n 30/3/2005 tarihli ve 5326 sayılı Kabahatler\r\n Kanununun 17 nci maddesinin yedinci fıkrasında idari para cezalarının her\r\n takvim yılı başından geçerli olmak üzere o yıl için 4/1/1961 tarihli ve 213\r\n sayılı Vergi Usul Kanununun mükerrer 298 inci maddesi hükümleri uyarınca\r\n tespit ve ilân edilen yeniden değerleme oranında artırılmak suretiyle\r\n uygulanacağı ve bu şekilde yapılacak hesaplamalarda bir Türk Lirasının\r\n küsurunun dikkate alınmayacağı hükmü yer almaktadır. \n Hazine ve Maliye Bakanlığı tarafından hazırlanarak\r\n 24/11/2026 tarihli ve 33440 sayılı Resmî Gazete’de yayımlanan Vergi Usul\r\n Kanunu Genel Tebliği (Sıra No: 599) uyarınca 2026 yılı için yeniden\r\n değerleme oranı %27,83 (yirmi yedi virgül seksen üç) olarak tespit ve ilan\r\n edilmiştir. \n Bu duruma binaen, 2920 sayılı Kanunun 143 üncü ve\r\n 144 üncü maddelerinde yer alan para cezaları 1/1/2027 tarihinden itibaren\r\n ekte belirtilen miktarlarda uygulanacaktır. \n Tebliğ olunur. \n Eki için tıklayınız."
+  },
+  {
+   "n": 13,
+   "file": "Resmi_Gazete_20261230-13.htm",
+   "official_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-13.htm",
+   "issuer": "Sivil Havacılık Genel Müdürlüğünden",
+   "title": "SİVİL HAVACILIK GENEL MÜDÜRLÜĞÜ TARAFINDAN VERİLECEK İDARİ PARA CEZALARI HAKKINDA YÖNETMELİKTE YER ALAN İDARİ PARA CEZALARININ YENİDEN DEĞERLENDİRİLMESİNE İLİŞKİN TEBLİĞ",
+   "energy": false,
+   "method": "htm",
+   "chars": 2243,
+   "verification": {
+    "passes": 1,
+    "unconfirmed_numbers": [],
+    "note": "HTML metin — doğrudan okunur"
+   },
+   "decisions": [],
+   "text": "30 Aralık 2026 ÇARŞAMBA \n Resmî Gazete \n Sayı : 33476 \n TEBLİĞ \n Sivil Havacılık Genel Müdürlüğünden: \n SİVİL HAVACILIK\r\n GENEL MÜDÜRLÜĞÜ TARAFINDAN VERİLECEK İDARİ \n PARA CEZALARI HAKKINDA YÖNETMELİKTE YER ALAN İDARİ \n PARA CEZALARININ YENİDEN DEĞERLENDİRİLMESİNE \n İLİŞKİN TEBLİĞ \n (2027/2) \n 14/10/1983 tarihli ve 2920 sayılı Türk Sivil\r\n Havacılık Kanununun 143 üncü maddesine dayanılarak hazırlanan ve 29/1/2013\r\n tarihli ve 28543 sayılı Resmî Gazete’de yayımlanan Sivil Havacılık Genel\r\n Müdürlüğü Tarafından Verilecek İdari Para Cezaları Hakkında Yönetmelik\r\n (SHY-İPC)’in 10 uncu maddesinde; \n “(1) Bu Yönetmelikte belirlenen idari para cezaları\r\n 5326 sayılı Kanunun 17 nci maddesinin yedinci fıkrasına uygun şekilde\r\n yeniden değerleme oranında arttırılarak uygulanır. Yeniden değerleme\r\n yapılarak belirlenen idari para cezası sınırlarına ilişkin Tebliğ her yıl\r\n Resmî Gazete’de yayımlanır ve Genel Müdürlüğün internet sayfasında duyurulur. \n (2) İdari para cezası karşılıkları yeniden\r\n değerlemeye göre 4/1/1961 tarihli ve 213 sayılı Vergi Usul Kanununun\r\n mükerrer 298 inci maddesi hükümleri uyarınca tespit ve Maliye Bakanlığınca\r\n ilan edilen alt sınırın altında olamaz.” hükmü yer almaktadır. \n 30/3/2005 tarihli ve 5326 sayılı Kabahatler\r\n Kanununun 17 nci maddesinin yedinci fıkrasında idari para cezalarının her\r\n takvim yılı başından geçerli olmak üzere o yıl için 213 sayılı Vergi Usul\r\n Kanununun mükerrer 298 inci maddesi hükümleri uyarınca tespit ve ilân\r\n edilen yeniden değerleme oranında artırılmak suretiyle uygulanacağı ve bu\r\n şekilde yapılacak hesaplamalarda bir Türk Lirasının küsurunun dikkate\r\n alınmayacağı hükmü yer almaktadır. \n Hazine ve Maliye Bakanlığı tarafından hazırlanarak\r\n 24/11/2026 tarihli ve 33440 sayılı Resmî Gazete’de yayımlanan Vergi Usul\r\n Kanunu Genel Tebliği (Sıra No: 599) uyarınca 2026 yılı için yeniden\r\n değerleme oranı %27,83 (yirmi yedi virgül seksen üç) olarak tespit ve ilan\r\n edilmiştir. \n Bu duruma binaen, Sivil Havacılık Genel Müdürlüğü\r\n Tarafından Verilecek İdari Para Cezaları Hakkında Yönetmelik (SHY-İPC)’te\r\n yer alan idari para cezaları, 1/1/2027 tarihinden itibaren Ek-1 ve Ek-2’de\r\n belirtilen miktarlarda uygulanacaktır. \n Tebliğ olunur. \n Ekleri için tıklayınız."
+  },
+  {
+   "n": 14,
+   "file": "Resmi_Gazete_20261230-14.htm",
+   "official_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-14.htm",
+   "issuer": "Helal Akreditasyon Kurumundan",
+   "title": "2027 YILI HELAL AKREDİTASYON KURUMU İDARİ PARA CEZALARININ YENİDEN DEĞERLEMESİNE İLİŞKİN TEBLİĞ",
+   "energy": false,
+   "method": "htm",
+   "chars": 971,
+   "verification": {
+    "passes": 1,
+    "unconfirmed_numbers": [],
+    "note": "HTML metin — doğrudan okunur"
+   },
+   "decisions": [],
+   "text": "30 Aralık 2026 ÇARŞAMBA \n Resmî Gazete \n Sayı : 33476 \n TEBLİĞ \n Helal Akreditasyon Kurumundan: \n 2027 YILI HELAL\r\n AKREDİTASYON KURUMU İDARİ PARA \n CEZALARININ YENİDEN DEĞERLEMESİNE \n İLİŞKİN TEBLİĞ \n Amaç ve\r\n kapsam \n MADDE 1- (1) 1/11/2017 tarihli ve\r\n 7060 sayılı Helal Akreditasyon Kurumu ile İlgili Bazı Düzenlemeler Hakkında\r\n Kanunun ek 1 inci maddesinde düzenlenmiş olan idari para cezalarının alt ve\r\n üst limitlerinin, 24/11/2026 tarihli ve 33440 sayılı Resmî Gazete’de\r\n yayımlanan Vergi Usul Kanunu Genel Tebliği (Sıra No: 599)’ nde 2026 yılı için yeniden değerleme oranı olarak\r\n tespit edilen %27,83 (yirmi yedi virgül seksen üç) artışın uygulanması\r\n sonrasında, bu Tebliğin yayımı tarihinden 31/12/2027 tarihine kadar geçerli\r\n olmak üzere belirlenen yeni değerleri aşağıdaki gibidir: \n Yürürlük \n MADDE 2- (1) Bu Tebliğ yayımı tarihinde yürürlüğe girer. \n Yürütme \n MADDE 3- (1) Bu Tebliğ hükümlerini Helal Akreditasyon\r\n Kurumu Yönetim Kurulu yürütür."
+  },
+  {
+   "n": 15,
+   "file": "Resmi_Gazete_20261230-15.pdf",
+   "official_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-15.pdf",
+   "issuer": "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumundan",
+   "title": "KURUL KARARI",
+   "energy": false,
+   "method": "ocr",
+   "chars": 2396,
+   "verification": {
+    "passes": 3,
+    "glyphs_unanimous": "0/0",
+    "ocr_pages": [
+     1,
+     2
+    ],
+    "unconfirmed_numbers": [
+     "75935942",
+     "050.01.04",
+     "722",
+     "364",
+     "6.014",
+     "18.050",
+     "2.812",
+     "1.604",
+     "4.014"
+    ],
+    "note": "ocr_pages içindeki sayılar sayfa görüntüsünden ayrıca doğrulanmalı"
+   },
+   "decisions": [],
+   "text": "30 Aralık 2026 ÇARŞAMBA Resmi Gazete Sayı : 33476\n\nKURUL KARARI\n\nKamu Gözetimi, Muhasebe ve Denetim Standartları Kurumundan:\n\nKURUL KARARI\nKarar No: 75935942-050.01.04-(01/48700| Karar Tarihi: 28.12.2026\n\nKonu: Hizmet Bedellerinin Güncellenmesi\n\n660 sayılı Kanun Hükmünde Kararnamenin 19 uncu maddesi ile 26/12/2012 tarihli ve\n28509 sayılı Resmi Gazetede yayımlanan Bağımsız Denetim Yönetmeliğinin 48 inci maddesi\nve 17.01.2025 tarihli ve 32785 sayılı Resmi Gazetede yayımlanan Sürdürülebilirlik Denetimi\n\nYönetmeliğinin 32 nci maddesine istinaden,\n\n1) Bağımsız denetçi kimliği, bağımsız denetçi belgesi, sürdürülebilirlik denetçi belgesi,\n\nbağımsız denetçi mührü ücretlerinin,\n\n2) KAYİK Hariç yetkilendirilen denetim kuruluşu belgesi, KAYİK Dahil\nyetkilendirilen denetim kuruluşu belgesi, sürdürülebilirlik alanında yetkili bağımsız denetim\n\nkuruluşu belgesi, denetimi üstlenen bağımsız denetçi yetkilendirme ücretlerinin,\n\n3) Kurumsal Sürdürülebilirlik Raporlama Uzmanlığı (KSRU) lisans belgesi, Kurumsal\nSürdürülebilirlik o Raporlama Uzmanlığı (KSRU) lisanslama sınavı ve Kurumsal\nSürdürülebilirlik Raporlama Uzmanlığı (KSRU) lisanslama sınav sorularına ve sonuçlarına\n\nitiraz ücretlerinin,\n\n01/01/2027 tarihinden itibaren geçerli olmak üzere, yeni bir belirleme yapılıncaya kadar\n\nEK-iİ'de yer alan tabloda gösterildiği şekilde belirlenmesine oy birliğiyle karar verilmiştir.\n\nEK-I\n\nKamu Gözetimi Kurumu\nHizmetlere İlişkin Ücret Listesi\n\nMücbir Sebeplerle Zayi Zayi Edilmesi Sınav Ücreti\nİlk Defa Edilmesi veya Eskisi Sebebiyle Eskisi İade (TU)\nTürü Verilmesi İade Edilmesi Halinde | Edilmeyen Hallerde\nHalinde (TL) Yenileme Ücreti (TL) Yenileme Ücreti (TL)\n\nBağımsız Denetçi Kimliği 722 364 1.208 -\nBağımsız Denetçi Belgesi 2.410 1.208 3.611 -\nSürdürülebilirlik Denetçisi Belgesi 2.410 1.208 3.611 -\nKurumsal Sürdürülebilirlik Raporlama 6.392 3.196 9.587 -\nUzmanlığı (KSRU) Lisans Belgesi\nBağımsız Denetim KAYİK Dahil 24.096 12.048 36.112 -\nKuruluşu Belgesi\n\nKAYİK Hariç 12.048 6.014 18.050 -\nŞürdürülebilirlik Alanında Yetkili 80.213 40.107 120.320 -\nBağımsız Denetim Kuruluşu Belgesi\nDenetimi Üstlenen Bağımsız Denetçi 24.096 - - -\nYetkilendirme\nBağımsız Denetçi Mührü 2.812 1.604 4.014 -\nKurumsal Sürdürülebilirlik Raporlama - - - 1.534\nUzmanlığı (KSRU) Lisanslama Sınavı\nKurumsal Sürdürülebilirlik Raporlama - - - 250\n\nUzmanlığı (KSRU) Lisanslama Sınav\nSorularına ve Sonuçlarına İtiraz\n\n"
+  },
+  {
+   "n": 16,
+   "file": "Resmi_Gazete_20261230-16.pdf",
+   "official_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-16.pdf",
+   "issuer": "",
+   "title": "",
+   "energy": false,
+   "method": "ocr",
+   "chars": 557,
+   "verification": {
+    "passes": 3,
+    "glyphs_unanimous": "0/0",
+    "ocr_pages": [
+     1
+    ],
+    "unconfirmed_numbers": [],
+    "note": "ocr_pages içindeki sayılar sayfa görüntüsünden ayrıca doğrulanmalı"
+   },
+   "decisions": [],
+   "text": "30 Aralık 2026 ÇARŞAMBA Resmi Gazete Sayı : 33476\n\nCUMHURBAŞKANI KARARI\n\nKarar Sayısı: 12171\n\nTicari ithalat maksadı dışında yurt dışından getirilecek televizyon, radyo, video ve\nbirleşik cihazlar ile görsel ve/veya işitsel yayınları alabilen diğer cihazlardan 2027 yılında\nalınacak maktu ücretlerin, 23/12/2019 tarihli ve 1841 sayılı Cumhurbaşkanı Kararında yer\naldığı şekilde tespit edilmesine, 3093 sayılı Türkiye Radyo-Televizyon Kurumu Gelirleri\nKanununun 4 üncü maddesi gereğince karar verilmiştir.\n\n29 Aralık 2026\n\nRecep Tayyip ERDOĞAN\nCUMHURBAŞKANI\n"
+  },
+  {
+   "n": 17,
+   "file": "Resmi_Gazete_20261230-17.pdf",
+   "official_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-17.pdf",
+   "issuer": "",
+   "title": "",
+   "energy": false,
+   "method": "ocr",
+   "chars": 5350,
+   "verification": {
+    "passes": 3,
+    "glyphs_unanimous": "0/0",
+    "ocr_pages": [
+     1,
+     2,
+     3
+    ],
+    "unconfirmed_numbers": [],
+    "note": "ocr_pages içindeki sayılar sayfa görüntüsünden ayrıca doğrulanmalı"
+   },
+   "decisions": [],
+   "text": "30 Aralık 2026 ÇARŞAMBA Resmi Gazete Sayı : 33476\n\nCUMHURBAŞKANI KARARI\n\nKarar Sayısı: 12172\n\n30/5/1985 tarihli ve 3212 sayılı Kanun kapsamında 2027 yılında anlaşma\nakdedilmeksizin verilebilecek mal veya hizmetlerin parasal limiti ile cinsinin belirlenmesine\nilişkin ekli Kararın yürürlüğe konulmasına, anılan Kanunun 7 nci maddesi gereğince karar\nverilmiştir.\n\n29 Aralık 2026\n\nRecep Tayyip ERDOĞAN\nCUMHURBAŞKANI\n\n29/12/2026 TARİHLİ VE 12172 SAYILI CUMHURBAŞKANI KARARININ EKİ\nKARAR\n\nParasal limit\n\nMADDE 1- (1) 30/5/1985 tarihli ve 3212 sayılı Kanun kapsamında 2027 yılında\nanlaşma akdedilmeksizin dost veya müttefik devletlere ve bu devletlerde bulunan kamu veya\nözel nitelikteki kurum ve kuruluşlara, özel kurum ve kuruluşlar bakımından anılan Kanunun\n2 nci maddesinin (b) bendinin (1) ve (2) numaralı alt bentlerinde yer alan hükümler saklı\nkalmak üzere, mal veya hizmetin hibesi, mübadelesi veya yardım olarak verilmesinde\nuygulanacak parasal limit 3 milyar 500 milyon Türk Lirası olarak belirlenmiştir.\n\nMal ve hizmetlerin cinsi\nMADDE 2- (1) 1 inci madde kapsamında anlaşma akdedilmeksizin protokolle\nverilebilecek mal ve hizmetlerin cinsi ekli listede gösterildiği şekilde belirlenmiştir.\n\nYürürlük\nMADDE 3- (1) Bu Karar 1/1/2027 tarihinde yürürlüğe girer.\n\nYürütme\nMADDE 4- (1) Bu Karar hükümlerini Milli Savunma Bakanı yürütür.\n\nLİSTE\nMalzeme ve Hizmetin Cinsi\n1. Silah ve mühimmat ile bunlara ait yedek parçalar,\n2. Yiyecek ve içecek malzemeleri,\n3. Askeri giyim kuşam ve kumaş, iplik ve benzeri tekstil malzemeleri,\n4. Kişisel teçhizat malzemeleri (sırt çantası, mühimmat yeleği, kompozit başlık, matara, hedik, kayak takımı\nve benzeri),\n5. Kara, deniz ve hava araçları ile bunlara ait alt sistemler ve yedek parçaları,\n6. İlaç, ilaç hammaddesi ve tıbbi sarf malzemeleri (yeşil reçete ile satılanlar hariç),\n7. Sağlık cihazları, ekipmanları ve bunlara ait yedek parçalar,\n8. Bando malzemeleri,\n9. Canlı hayvan (at, köpek ve benzeri) ile bunlara ait yiyecek ve bakım malzemeleri,\n10. Ofis ve kırtasiye malzemeleri,\n11. Döşeme ve demirbaş malzemeleri,\n12. Spor malzemeleri ve spor salonu donanımları (koşu bandı, kondisyon bisikleti ve benzeri),\n13. Temizlik ve dezenfektan sarf malzemeleri,\n14. Bilgisayar (askeri maksatla kullanılmamış veya hiç kullanılmamış olması), yazıcı, tarayıcı ve sarf\nmalzemeleri,\n15. Televizyon, barko cihazı, telefon (kriptosuz), belgegeçer cihazı ve fotokopi makinesi ile bunlara ait\nyedek parçalar,\n16. Eğitim ve eğitim yardımcı malzemeleri ile eğitim, tatbikat, müsabaka/yarışma, toplantı, ziyaret için\ngelen yabancı personele yönelik iaşe, ibate ve hizmetleri,\n17. Dikimevinde kullanılabilecek tekstil makinaları ve yedek parçalar,\n18. Yayınlar,\n19. Mutfaklarda kullanılan makine, teçhizat ve bunlara ait yedek parçaları,\n20. Tabak, bardak, sürahi gibi krom çelik, cam, porselen ve benzeri sofra malzemeleri,\n21. Komple jeneratör ve yedek parçaları,\n22. Her türlü giyim kuşam malzemesi, aksesuar, teçhizat, kılıç ve meç,\n23. Kâğıt üzerine basılan ve sayısal ortamlarda bulunan haritalar (gizlilik dereceli olanlar hariç),\n24. Arama, kurtarma maksadıyla kullanılan teknik ekipman ve malzemeler,\n25. Akaryakıt ve yakacak,\n26. Yer, yakıt ve liman kolaylık hizmetleri,\n27. Gazlar (oksijen, asetilen ve benzeri),\n28. Botlar (plastik, şişme, fleksiglas, ahşap, metal ve benzeri),\n29. Boya ve kimyevi malzemeler (patlayıcı madde hariç),\n30. Seyrüsefer (deniz/hava) cihazları, ekipmanları ve bunlara ait yedek parçalar,\n31. Sergi amaçlı ve eğitim yardımcısı olarak kullanılmak üzere talep edilen, gayri askeri hale getirilmiş,\nfaal olarak kullanılmayacak olan her türlü kara, deniz ve hava aracı ve destek teçhizatı ile bunların\nsergilenmesinde eğitim yardımcısı olarak kullanılmasında ihtiyaç duyulacak yedek parçalar,\n32. Danışmanlık hizmeti, askeri ve özel ihtisas konularında eğitim ve teknik destek hizmeti ile bakım ve\nonarım hizmetleri,\n33. Mayınlı sahaların/tarlaların keşfi ve temizlenmesi, patlayıcı maddelerin/şüpheli cisimlerin keşfi ve\nzararsız hale getirilmesi maksadıyla uzman ekip ve malzeme desteği sağlanması,\n34. İnsansız hava araçları, dron ve dronsavarlar,\n35. Hizmet dışına ayrılmış durumdaki gemiler ve platformlar,\n36. Afet ve acil durumlarda ulaştırma hizmeti, arama kurtarma ve kırım kurtarma faaliyetleri ve bu\nfaaliyetlerin ulaştırma hizmeti, hibe edilen malzemelerin ulaştırma hizmeti, tatbikat ve müsabaka/yarışma,\ntoplantı, ziyaret ile eğitim görecek yabancı personelin taşınmasına yönelik ulaştırma hizmeti,\n37. Afet ve acil durumlarda kullanılan prefabrik yapılar, çadır, battaniye, yemek ve ısınma faaliyetlerinde\nkullanılan malzemeler,\n38. Aydınlatma cihazları,\n\n39. Dalış malzemeleri (tüp, kurbağa adam kıyafeti, maske ve benzeri),\n\n40. Atıklar,\n\n41. Muhabere ve bilgi sistem malzemeleri (kriptosuz olarak ve kullanılmış ve/veya güvenli silinmiş olsalar\ndahi herhangi bir bilgi yüklenmiş hard diskler ve depolama birimleri hariç),\n\n42. Optik ve elektrooptik malzeme, sistemler ve yedek parçaları,\n\n43. Taşınabilir şarz cihazı (Powerbank).\n\nNot 1: Üçüncü taraf kısıtına tabi malzemenin hibesi, mübadelesi veya yardım olarak verilmesinde ilgili\nülkeden transfer müsaadesi alınmasını müteakip yapılacaktır.\n\nNot 2: Listede bulunan malzeme ve hizmetin hibesi, mübadelesi veya yardım olarak verilmesi işlemleri,\nDışişleri Bakanlığının uygun görüşünün alınmasını müteakip yapılacaktır.\n"
+  },
+  {
+   "n": 18,
+   "file": "Resmi_Gazete_20261230-18.pdf",
+   "official_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-18.pdf",
+   "issuer": "",
+   "title": "",
+   "energy": false,
+   "method": "ocr",
+   "chars": 864,
+   "verification": {
+    "passes": 3,
+    "glyphs_unanimous": "0/0",
+    "ocr_pages": [
+     1
+    ],
+    "unconfirmed_numbers": [],
+    "note": "ocr_pages içindeki sayılar sayfa görüntüsünden ayrıca doğrulanmalı"
+   },
+   "decisions": [],
+   "text": "30 Aralık 2026 ÇARŞAMBA Resmi Gazete Sayı : 33476\n\nCUMHURBAŞKANI KARARI\n\nKarar Sayısı: 12173\n\nKamu kurum ve kuruluşlarının ürettikleri bazı mal ve hizmetlerden ücretsiz veya\nindirimli olarak faydalanacakların tespitine ilişkin ekli Kararın yürürlüğe konulmasına,\n4736 sayılı Kanunun | inci maddesi gereğince karar verilmiştir.\n\n29 Aralık 2026\n\nRecep Tayyip ERDOĞAN\nCUMHURBAŞKANI\n\n29/12/2026 TARİHLİ VE 12173 SAYILI CUMHURBAŞKANI KARARININ EKİ\nKARAR\nMADDE 1- (1) 1 Ocak 2027 Cuma günü Başkentray, Marmaray, İZBAN, Sirkeci-\nKazlıçeşme Raylı Sistem Hattı ve Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı\nseferlerinden yararlanacak olanlar, 8/1/2002 tarihli ve 4736 sayılı Kanunun | inci maddesinin\nbirinci fıkrası hükmünden muaftır.\n\nMADDE 2- (1) Bu Karar yayımı tarihinde yürürlüğe girer.\n\nMADDE 3- (1) Bu Karar hükümlerini Ulaştırma ve Altyapı Bakanı yürütür.\n"
+  }
+ ]
+}
