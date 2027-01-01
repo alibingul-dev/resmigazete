@@ -3,7 +3,7 @@
 Resmî Gazete okuyucu — rg/ klasöründeki günün dosyalarını OKUR, tek bir JSON'a yazar,
 sonra kaynak dosyaları (.pdf / .htm / .txt) SİLER. Hiçbir şey indirmez.
 
-Girdi : rg/Resmi_Gazete_YYYYMMDD-N.htm | .pdf   (tam sayı PDF'i — tiresiz olan — okunmaz, silinir)
+Girdi : rg/Resmi_Gazete_YYYYMMDD[Mk]-N.htm | .pdf   (Mk = k. mükerrer sayı)  (tam sayı PDF'i — tiresiz olan — okunmaz, silinir)
 Çıktı : rg/YYYYMMDD.json
   {
     "date": "2026-10-19", "issue": "33405",
@@ -19,6 +19,7 @@ Metin yolu:
 Kullanım:
   python3 scripts/rg_reader.py            # rg/ içindeki tüm tarihler
   python3 scripts/rg_reader.py --keep     # kaynak dosyaları silme (test için)
+  python3 scripts/rg_reader.py --dir=reread  # başka klasör (rg/ dışı klasörü otomatik yayın zinciri okumaz)
 
 Gerekenler: poppler-utils, tesseract-ocr + tesseract-ocr-tur, pip: pymupdf fonttools
 """
@@ -36,7 +37,10 @@ import pymupdf
 from fontTools.ttLib import TTFont
 
 RG = Path(__file__).resolve().parent.parent / "rg"
-NAME_RE = re.compile(r"^Resmi_Gazete_(\d{8})(?:-(\d+))?\.(htm|pdf|txt)$")
+NAME_RE = re.compile(r"^Resmi_Gazete_(\d{8})(?:M(\d+))?(?:-(\d+))?\.(htm|pdf|txt)$")
+# Taranmış kurul kararlarında metin katmanında yalnız bu şablon satırları olur; gerçek metin değildir
+# (27 Ara 2026: iki kurul kararı bu yüzden okunmuş sayıldı, OCR'a hiç gitmedi).
+TEMPLATE_RE = re.compile(r"(?m)^.*Yönetmelik Adı\s*[–—-]\s*\d+.*$|^.*Resm[iî] Gazete.*Sayı\s*:?\s*\d{5}.*$")
 ISSUE_RE = re.compile(r"Sayı\s*:?\s*(\d{5})")
 DECISION_RE = re.compile(r"Karar\s*N[oa]\s*[:.]?\s*(\d{4,6})\s*Karar\s*Tarihi\s*[:.]?\s*(\d{1,2}[./]\d{1,2}[./]\d{4})", re.I)
 ISSUER_RE = re.compile(r"([A-ZÇĞİÖŞÜ][^\n:]{2,120}?(?:Kurumundan|Kurulundan|Bakanlığından|Başkanlığından|"
@@ -51,7 +55,12 @@ def norm(s: str) -> str:
     return s.replace("İ", "i").replace("I", "ı").lower()
 
 
+def real_text(t: str) -> str:
+    return TEMPLATE_RE.sub("", t).strip()
+
+
 def looks_turkish(t: str) -> bool:
+    t = real_text(t)
     if len(t.strip()) < 300:
         return False
     low = norm(t)
@@ -211,9 +220,22 @@ def pdf_text(p: Path) -> tuple[str, str, dict]:
        metin PDF'in kendi glif dizisinden kurulur.
     3) Metin katmanı olmayan (taranmış) sayfalar: 3 tur OCR, sayılar turlar arası karşılaştırılır."""
     t = run(["pdftotext", "-layout", str(p), "-"])
-    if looks_turkish(t):
-        return t, "pdftotext", {"passes": 1, "unconfirmed_numbers": []}
     doc = pymupdf.open(str(p))
+    if looks_turkish(t):
+        # Metni olan belgede de tek tek taranmış sayfa olabilir: görseli olup gerçek metni olmayan sayfa OCR'a gider.
+        pages = t.split("\f")
+        scanned = [i for i, pg in enumerate(doc)
+                   if i < len(pages) and len(real_text(pages[i])) < 50 and pg.get_images()]
+        if not scanned:
+            return t, "pdftotext", {"passes": 1, "unconfirmed_numbers": []}
+        bad = []
+        with tempfile.TemporaryDirectory() as d:
+            for i in scanned:
+                txt, b = ocr_page_3pass(doc[i], d, i)
+                pages[i] = txt; bad += b
+        return "\n".join(pages), "ocr+pdftotext", {
+            "passes": 3, "ocr_pages": [i + 1 for i in scanned], "unconfirmed_numbers": bad,
+            "note": "ocr_pages içindeki sayılar sayfa görüntüsünden ayrıca doğrulanmalı"}
     g_pages, g_flags, gstats = glyph_decode(str(p))
     out, methods, bad, ocr_pages = [], set(), [], []
     with tempfile.TemporaryDirectory() as d:
@@ -257,8 +279,10 @@ def decisions_of(text: str) -> list[dict]:
 
 def read_day(day: str, files: list[Path]) -> dict:
     items, issue = [], None
-    for p in sorted(files, key=lambda x: int(NAME_RE.match(x.name).group(2) or 0)):
-        n, ext = NAME_RE.match(p.name).group(2), NAME_RE.match(p.name).group(3)
+    for p in sorted(files, key=lambda x: (int(NAME_RE.match(x.name).group(2) or 0),
+                                                 int(NAME_RE.match(x.name).group(3) or 0))):
+        _, mk, n, ext = NAME_RE.match(p.name).groups()
+        part = f"M{mk}" if mk else ""
         if n is None or ext == "txt":
             continue  # tam sayı PDF'i ve eski .txt dökümleri okunmaz
         if ext == "htm":
@@ -272,8 +296,9 @@ def read_day(day: str, files: list[Path]) -> dict:
         title = title_of(text, im.end()) if im else ""
         items.append({
             "n": int(n),
+            "supplement": int(mk) if mk else 0,
             "file": p.name,
-            "official_url": f"https://www.resmigazete.gov.tr/eskiler/{day[:4]}/{day[4:6]}/{day}-{n}.{ext}",
+            "official_url": f"https://www.resmigazete.gov.tr/eskiler/{day[:4]}/{day[4:6]}/{day}{part}-{n}.{ext}",
             "issuer": issuer,
             "title": title,
             "energy": any(w in norm(issuer + " " + title + " " + text[:2000]) for w in ENERGY_WORDS),
@@ -288,7 +313,11 @@ def read_day(day: str, files: list[Path]) -> dict:
 
 
 def main(argv: list[str]) -> None:
+    global RG
     keep = "--keep" in argv
+    for a in argv:
+        if a.startswith("--dir="):
+            RG = Path(__file__).resolve().parent.parent / a[6:]
     days: dict[str, list[Path]] = {}
     for p in RG.iterdir():
         m = NAME_RE.match(p.name)
@@ -300,6 +329,13 @@ def main(argv: list[str]) -> None:
     for day, files in sorted(days.items()):
         res = read_day(day, files)
         out = RG / f"{day}.json"
+        old = len(json.loads(out.read_text(encoding="utf-8")).get("items", [])) if out.exists() else 0
+        if len(res["items"]) < old:
+            print(f"::warning::{day}: yeni okuma {len(res['items'])} madde, eskisi {old}; eskisi korundu")
+            for p in files:
+                if not keep:
+                    p.unlink()
+            continue
         out.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"OK {day}: {len(res['items'])} madde · {res['energy_count']} enerji · sayı {res['issue']} → {out.name}")
         for it in res["items"]:

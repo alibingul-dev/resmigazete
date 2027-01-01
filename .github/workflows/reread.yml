@@ -1,0 +1,32 @@
+name: Re-read past days
+# reread/request.txt içindeki günleri (YYYYMMDD) yeniden indirir ve okur; çıktı yalnız reread/ klasörüne yazılır.
+# rg/ klasörüne DOKUNMAZ: otomatik yayın zinciri rg/'yi okuyor, yeniden okuma kendiliğinden yayına gitmesin (Ali, 1 Oca 2027).
+on:
+  push:
+    branches: [main]
+    paths: ["reread/request.txt"]
+permissions:
+  contents: write
+concurrency:
+  group: reread
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pymupdf fonttools
+      - run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils tesseract-ocr tesseract-ocr-tur
+      - run: python main_resmi.py reread $(grep -oE '^[0-9]{8}$' reread/request.txt) 2>&1 | tee reread/log.txt
+      - run: python scripts/rg_reader.py --dir=reread 2>&1 | tee -a reread/log.txt
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          find reread -name 'Resmi_Gazete_*' -delete
+          git add reread
+          git commit -m "Yeniden okuma $(date +%Y%m%d)" || echo "Degisiklik yok"
+          git pull --rebase && git push
