@@ -27,10 +27,12 @@ import collections
 import html
 import io
 import json
+import os
 import re
 import subprocess
 import sys
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import pymupdf
@@ -91,6 +93,11 @@ def htm_text(p: Path) -> str:
 GLYPH_PASSES = [(200, "4"), (300, "4"), (400, "6")]   # (dpi, tesseract psm)
 OCR_PASSES = [(300, "4"), (400, "4"), (400, "6")]
 NUM_RE = re.compile(r"%?\d+(?:[.,/:]\d+)*")
+# 30 Ara 2026 mükerrer sayısı 635 taranmış sayfaydı ve okuma 2,5 saatten uzun sürdü: sayfalar paralel okunur;
+# bu sınırın üstündeki belge tek tur okunur ve bütün sayıları "onaysız" işaretlenir.
+LONG_SCAN = 120
+WORKERS = os.cpu_count() or 2
+os.environ.setdefault("OMP_THREAD_LIMIT", "1")
 
 
 def ocr_words(png, psm="4"):
@@ -120,19 +127,24 @@ def page_chars(page):
 def glyph_votes(doc, dpi, psm, d):
     votes = collections.defaultdict(collections.Counter)
     k = dpi / 72
-    for i, page in enumerate(doc):
-        chars = page_chars(page)
-        if len(chars) < 200:
-            continue
-        png = f"{d}/g{dpi}_{psm}_{i}.png"
-        page.get_pixmap(dpi=dpi, colorspace="gray").save(png)
-        for (wx0, wy0, wx1, wy1, word) in ocr_words(png, psm):
-            inside = [c for c in chars
-                      if wx0 <= (c[1] + c[3]) / 2 * k <= wx1 and wy0 <= (c[2] + c[4]) / 2 * k <= wy1]
-            inside = sorted((c for c in inside if c[3] - c[1] > 0.5), key=lambda c: c[1])
-            if len(inside) == len(word):
-                for c, w in zip(inside, word):
-                    votes[c[0]][w] += 1
+    todo = [(i, chars) for i, chars in ((i, page_chars(p)) for i, p in enumerate(doc)) if len(chars) >= 200]
+    with ThreadPoolExecutor(WORKERS) as ex:
+        for at in range(0, len(todo), WORKERS * 2):      # diskte az dosya dursun diye parça parça
+            part = todo[at:at + WORKERS * 2]
+            pngs = []
+            for i, _ in part:                            # pymupdf iş parçacığı güvenli değil: çizim sırayla
+                pngs.append(f"{d}/g{dpi}_{psm}_{i}.png")
+                doc[i].get_pixmap(dpi=dpi, colorspace="gray").save(pngs[-1])
+            for (_, chars), words in zip(part, ex.map(lambda f: ocr_words(f, psm), pngs)):
+                for (wx0, wy0, wx1, wy1, word) in words:
+                    inside = [c for c in chars
+                              if wx0 <= (c[1] + c[3]) / 2 * k <= wx1 and wy0 <= (c[2] + c[4]) / 2 * k <= wy1]
+                    inside = sorted((c for c in inside if c[3] - c[1] > 0.5), key=lambda c: c[1])
+                    if len(inside) == len(word):
+                        for c, w in zip(inside, word):
+                            votes[c[0]][w] += 1
+            for f in pngs:
+                os.unlink(f)
     return votes
 
 
@@ -199,19 +211,33 @@ def ocr_png(png: str, psm: str = "4") -> str:
     return run(["tesseract", png, "-", "-l", "tur", "--psm", psm])
 
 
-def ocr_page_3pass(page, d, i):
-    """Taranmış sayfa: 3 tur OCR. Temel metin 400 dpi/psm4; bir sayı ancak üç turun üçünde de
-    aynı geçiyorsa onaylı. Not: sistematik hata (ör. '%' → '9') üç turda da aynı olabilir —
-    bu yüzden OCR sayfalarındaki sayılar ayrıca sayfa görüntüsünden kontrol edilmelidir."""
-    texts = []
-    for dpi, psm in OCR_PASSES:
-        png = f"{d}/o{i}_{dpi}_{psm}.png"
-        page.get_pixmap(dpi=dpi, colorspace="gray").save(png)
-        texts.append(ocr_png(png, psm))
-    base = texts[1]
-    sets = [collections.Counter(NUM_RE.findall(t)) for t in texts]
-    bad = [n for n in NUM_RE.findall(base) if not all(s[n] for s in sets)]
-    return base, bad
+def ocr_pages(doc, idx, d):
+    """Taranmış sayfalar: 3 tur OCR → {sayfa: (metin, onaysız sayılar)}, tur sayısı.
+    Temel metin 400 dpi/psm4; bir sayı ancak üç turun üçünde de aynı geçiyorsa onaylı.
+    Not: sistematik hata (ör. '%' → '9') üç turda da aynı olabilir — bu yüzden OCR sayfalarındaki
+    sayılar ayrıca sayfa görüntüsünden kontrol edilmelidir."""
+    passes = OCR_PASSES if len(idx) <= LONG_SCAN else [(300, "4")]
+    out = {}
+    with ThreadPoolExecutor(WORKERS) as ex:
+        for at in range(0, len(idx), WORKERS * 2):
+            part = idx[at:at + WORKERS * 2]
+            jobs = []
+            for i in part:
+                for dpi, psm in passes:
+                    png = f"{d}/o{i}_{dpi}_{psm}.png"
+                    doc[i].get_pixmap(dpi=dpi, colorspace="gray").save(png)
+                    jobs.append((png, psm))
+            texts = list(ex.map(lambda j: ocr_png(*j), jobs))
+            for png, _ in jobs:
+                os.unlink(png)
+            for n, i in enumerate(part):
+                t = texts[n * len(passes):(n + 1) * len(passes)]
+                if len(passes) == 1:
+                    out[i] = (t[0], NUM_RE.findall(t[0]))
+                    continue
+                sets = [collections.Counter(NUM_RE.findall(x)) for x in t]
+                out[i] = (t[1], [n_ for n_ in NUM_RE.findall(t[1]) if not all(c[n_] for c in sets)])
+    return out, len(passes)
 
 
 def pdf_text(p: Path) -> tuple[str, str, dict]:
@@ -230,28 +256,29 @@ def pdf_text(p: Path) -> tuple[str, str, dict]:
             return t, "pdftotext", {"passes": 1, "unconfirmed_numbers": []}
         bad = []
         with tempfile.TemporaryDirectory() as d:
-            for i in scanned:
-                txt, b = ocr_page_3pass(doc[i], d, i)
-                pages[i] = txt; bad += b
+            got, passes = ocr_pages(doc, scanned, d)
+        for i in scanned:
+            pages[i] = got[i][0]; bad += got[i][1]
         return "\n".join(pages), "ocr+pdftotext", {
-            "passes": 3, "ocr_pages": [i + 1 for i in scanned], "unconfirmed_numbers": bad,
+            "passes": passes, "ocr_pages": [i + 1 for i in scanned], "unconfirmed_numbers": bad,
             "note": "ocr_pages içindeki sayılar sayfa görüntüsünden ayrıca doğrulanmalı"}
     g_pages, g_flags, gstats = glyph_decode(str(p))
-    out, methods, bad, ocr_pages = [], set(), [], []
+    out, methods, bad, scanned_pages = [], set(), [], []
+    scanned = [i for i, page in enumerate(doc) if len(page_chars(page)) < 200]
     with tempfile.TemporaryDirectory() as d:
-        for i, page in enumerate(doc):
-            if len(page_chars(page)) >= 200:
-                out.append(re.sub(r" {2,}", " ", "\n".join(l.rstrip() for l in g_pages[i])))
-                bad += unconfirmed_glyph_numbers(g_pages[i], g_flags[i]); methods.add("glyph")
-            else:
-                txt, b = ocr_page_3pass(page, d, i)
-                out.append(txt); bad += b; methods.add("ocr"); ocr_pages.append(i + 1)
+        got, passes = ocr_pages(doc, scanned, d)
+    for i in range(len(doc)):
+        if i in got:
+            out.append(got[i][0]); bad += got[i][1]; methods.add("ocr"); scanned_pages.append(i + 1)
+        else:
+            out.append(re.sub(r" {2,}", " ", "\n".join(l.rstrip() for l in g_pages[i])))
+            bad += unconfirmed_glyph_numbers(g_pages[i], g_flags[i]); methods.add("glyph")
     verification = {
-        "passes": 3,
+        "passes": passes,
         "glyphs_unanimous": f"{gstats['unanimous']}/{gstats['glyphs']}",
-        "ocr_pages": ocr_pages,
+        "ocr_pages": scanned_pages,
         "unconfirmed_numbers": bad,
-        "note": "ocr_pages içindeki sayılar sayfa görüntüsünden ayrıca doğrulanmalı" if ocr_pages else "",
+        "note": "ocr_pages içindeki sayılar sayfa görüntüsünden ayrıca doğrulanmalı" if scanned_pages else "",
     }
     return "\n".join(out), "+".join(sorted(methods)), verification
 
